@@ -579,7 +579,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-11-27"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Love",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-11-28"
     }
   ],
-  "last_updated": "2026-11-27T15:36:14.041196"
+  "last_updated": "2026-11-28T14:31:41.129799"
 }

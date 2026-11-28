@@ -23879,7 +23879,399 @@
       "transliteration": "ghushinvidan sikhe m-akvs.",
       "category": "Doctor & Pharmacy",
       "generated_at": "2026-11-27T15:36:14.025360"
+    },
+    {
+      "english": "The rain has stopped, finally.",
+      "georgian": "წვიმა შეჩერდა, საბოლოოდ.",
+      "transliteration": "tsvim a shech'erta, sabolood",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is it going to clear up?",
+      "georgian": "მოიწმინდება თუ არა ცა?",
+      "transliteration": "moimindeba tu ara ts a",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I can feel the air getting cooler.",
+      "georgian": "ჰაერი უფრო გრილდება, ვგრძნობ.",
+      "transliteration": "haeri ufro grildeba, vgrdzob",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Clouds are rolling in, look.",
+      "georgian": "ღრუბლები მოდიან, ნახე.",
+      "transliteration": "ghrublebi modian, na khe",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "It s overcast, but not depressing.",
+      "georgian": "მოღრუბლულია, მაგრამ მაინც არ არის მძიმე.",
+      "transliteration": "moghrubli a, magram mainc ar aris mtsa me",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Have you heard thunder lately?",
+      "georgian": "ბოლოს ჭექა-ქუხილი ხომ არ გესმის?",
+      "transliteration": "bolos ch'eka-q'ukhili khom ar gesmis",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "My allergies are acting up today.",
+      "georgian": "ჩემს ალერგიას დღეს ისევ ეშლება.",
+      "transliteration": "chems aler gi as dghes iseve eshl eba",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Could I get visitor badge, please?",
+      "georgian": "შემიძლია, მოვითხოვო სტუმრის ბადჟი, გთხოვთ?",
+      "transliteration": "shemdzlia, movitxovo stumris badge, gtxovt",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Where do I pick up keys?",
+      "georgian": "სად ვიღებ გასაღებებს?",
+      "transliteration": "sad vigheb sasagebebs",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I need to print these today.",
+      "georgian": "ესენი დღეს უნდა დავბეჭდო.",
+      "transliteration": "eseni dghes unda davbechdo",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is the conference room available?",
+      "georgian": "საკონფერენციო ოთახი თავისუფალია?",
+      "transliteration": "sak'onferentsio otaxi tavisuplea",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Can you share that document link?",
+      "georgian": "გთხოვთ, გამომიგზავნოთ დოკუმენტის ლინკი?",
+      "transliteration": "gtxovt, gamomigzavnot dokumentis linki",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I forgot my badge, sorry.",
+      "georgian": "ბადჟი დამავიწყდა, ბოდიში.",
+      "transliteration": "badgei damavitskda, bodishi",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Who should I email about this?",
+      "georgian": "ვინც უნდა მივწერო ამისთვის?",
+      "transliteration": "vinc unda mivcero amisistvis",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I need to pick up my laundry",
+      "georgian": "მჭირდება, ლავსი გავიტანო და ავიღო",
+      "transliteration": "mchirdeba, kavesi GAVITANO da AVIKO",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Can we invite grandma for dinner?",
+      "georgian": "შევიწვიეთ ბებო სადილზე, ხომ არ შეიძლება?",
+      "transliteration": "sheviviet Bebo sadilze, khom ar sheidzleba?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "The kids made a blanket fort",
+      "georgian": "ბავშვებმა საბნის კოტეჯი გააკეთეს",
+      "transliteration": "bavshvebma SABNIS kOTjezi gaaketეს",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I found your missing mug, here",
+      "georgian": "მოვძებნე შენი დაკარგული ჭიქა, აი",
+      "transliteration": "movzebne SHENi dakarguli CHIKA, ai",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Please close the window, it’s cold",
+      "georgian": "გთხოვ, ფანჯარა დახურე, ცივა",
+      "transliteration": "gvtxov, pANjara daxure, civA",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "We’re hosting friends, bring drinks",
+      "georgian": "ჩვენ ვუმასპინძლებთ მეგობრებს, მოიტანე სასმელი",
+      "transliteration": "chven vUMaspridzlebt megobrebs, MOITANE sasmeli",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I’ll take out the trash after dinner",
+      "georgian": "საღამოს სადილის შემდეგ ნაგავს გავიტან",
+      "transliteration": "sagamos sadilis shemdeg nagavs gavitan",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Come closer, I miss you.",
+      "georgian": "მოდი ახლოს, მომენატრე.",
+      "transliteration": "MODi AXLOS, mOMEnaTRE.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Your presence calms my whole day.",
+      "georgian": "შენი ყოფნა მთელ დღეს მაწყნარებს.",
+      "transliteration": "SHENI QOFNA MTEL DGes MAQNYAREBS.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I want to grow with you.",
+      "georgian": "მინდა შენთან ერთად გავიზარდო.",
+      "transliteration": "MINDA SHENTan ERTAD GAVIZARDO.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Say it again, I need that.",
+      "georgian": "კიდევ ერთხელ მითხარი, მჭირდება.",
+      "transliteration": "KIdev ERTHJER MiTKhari, MKIRdeba.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I feel chosen when you listen.",
+      "georgian": "გირჩევენ, როცა ყურადღებით მისმენ.",
+      "transliteration": "gIRCHEVEN, RODESA HJURDAWHyET MiSMEN.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Let’s laugh, even after hard days.",
+      "georgian": "მოვიცინოთ, მძიმე დღეების შემდეგაც.",
+      "transliteration": "MOViCINOT, MIMRE DGEebIS SHEmdegac.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I forgive fast, for us.",
+      "georgian": "მეძნელება, მაგრამ სწრაფად გპატიობ.",
+      "transliteration": "meZneleba, magram SQRApiT gPATiOB.",
+      "category": "Love",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "How often do buses come?",
+      "georgian": "რამდენად ხშირად მოდის ავტობუსი?",
+      "transliteration": "ramdenad CHER-khAD modis avtobuSI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is the metro crowded right now?",
+      "georgian": "მეტრო ახლა ხომ არ არის გადაჭედილი?",
+      "transliteration": "MET-ro N-A KHOM ar aris gaDACheDili?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Does this bus have Wi-Fi?",
+      "georgian": "ამ ავტობუსს აქვს Wi-Fi?",
+      "transliteration": "am avtobuSS A KVS Wi-Fi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Where can I charge my phone?",
+      "georgian": "სად შემიძლია ტელეფონის დატენვა?",
+      "transliteration": "sad sheMIEZlia te-le-fON-is daTENva?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is there step-free access here?",
+      "georgian": "აქ აქვს შეზღუდული გადაადგილების გზა?",
+      "transliteration": "akvs gA-zA gA-dA-Jla-de-bis GA-za?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Do you accept contactless payments?",
+      "georgian": "იღებთ კონტაქტლეს გადახდას?",
+      "transliteration": "ighebt konTAKT-les ga-dAK-das?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is there a discount for students?",
+      "georgian": "სტუდენტებზე ფასდაკლება არის?",
+      "transliteration": "studEN-teb-ze PAS-dA-kleba A R-is?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Morning light, I breathe and smile.",
+      "georgian": "დილით მზეს ვუშვებ, სუნთქვას ვიმშვიდებ და ვიღიმი.",
+      "transliteration": "dilit mzes vushveb, SUNTSKHvas vimshvideb da VIღimi",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I tidy my room for ten minutes.",
+      "georgian": "ოთახს ათ წუთს ვალაგებ და ვამზადებ დღის დასაწყებად.",
+      "transliteration": "otakhs A T MIUTs valageb da vAMzadeb dgis dasawyebad",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Shoes on, keys in my hand.",
+      "georgian": "ფეხსაცმელს ვიცვამ, გასაღებს ხელში ვიღებ.",
+      "transliteration": "peksatsmels VICvam, gasaghebs khelshi vgIVeb",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I leave early so I’m not rushed.",
+      "georgian": "ცოტათი ადრე გავდივარ, არ ვჩქარობ.",
+      "transliteration": "tsotati adrE gavdivar, ar vCHQAROB",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I grab fruit, no complicated plan.",
+      "georgian": "ხილს ვიღებ, გართულებას არ ვიწყებ.",
+      "transliteration": "khils vIKEB, gartulebas ar viTSYEB",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I eat slowly, just to feel present.",
+      "georgian": "ნელა ვჭამ, რომ აქვე ვიყო.",
+      "transliteration": "neLA vcham, rom AKhve viyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I water the plants, then continue.",
+      "georgian": "ყვავილებს წყალს ვუსხამ, მერე ვაგრძელებ.",
+      "transliteration": "qvAvilebs wYals vUSham, MERE vAGrdZeleb",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "How do you celebrate family milestones?",
+      "georgian": "როგორ აღნიშნავთ ოჯახურ მნიშვნელოვან მოვლენებს?",
+      "transliteration": "rogor aRniSnavt ojaxur mniSvnelovan movlenebs?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I love the way stories get passed on.",
+      "georgian": "მომწონს, როგორ გადადის ისტორიები თაობიდან თაობაში.",
+      "transliteration": "momwons, rogor gadadis istoriebi taobidan taobashi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "What music do you play at weddings?",
+      "georgian": "რა მუსიკას უკრავენ ქორწილებში?",
+      "transliteration": "ra musikas ukraven qortsilebshi?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "That bell sounds like a calm ritual.",
+      "georgian": "ეს ზარი თითქოს მშვიდ ტრადიციას ჰგავს.",
+      "transliteration": "es zari TiTqos mSvid tradicias hgavs",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Do you dress up for the holiday nights?",
+      "georgian": "ჰგზავნით თავს სადღესასწაულო საღამოებზე ლამაზად?",
+      "transliteration": "hgzasvnit Tavs sadgasesaSualo saRamoebze lamazad?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I brought flowers, for the guests.",
+      "georgian": "ყვავილები მოვიტანე სტუმრებისთვის.",
+      "transliteration": "qvililebi movitane stumrebistvis",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Tell me, what does this festival mean?",
+      "georgian": "მითხარი, რას ნიშნავს ეს ფესტივალი?",
+      "transliteration": "mitxari, ras niSnavs es festivali?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Can I see the specials today?",
+      "georgian": "შეიძლება დღეს სპეციალები ვნახო?",
+      "transliteration": "SheiZleba dRes speTsialebi vnaxo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "I’d like something light for lunch.",
+      "georgian": "ლანჩზე რამე მსუბუქი მინდა.",
+      "transliteration": "LanChze rame msubuqi minda.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "How spicy is this dish?",
+      "georgian": "რამდენად ცხარეა ეს კერძი?",
+      "transliteration": "ramdenad tsxaRea es kerZhi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Could I get it mild, please?",
+      "georgian": "შეიძლება რბილად მომიტანოთ, გთხოვთ?",
+      "transliteration": "SheiZleba rbilad momitanot, gTxovt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Do you have a kids portion?",
+      "georgian": "ბავშვებისთვის პორციაც გაქვთ?",
+      "transliteration": "bavShvebistvis porTsiaC gaqvt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "Is this vegetarian dish really vegetarian?",
+      "georgian": "ეს ვეგეტარიანული კერძი ნამდვილად ვეგეტარიანულია?",
+      "transliteration": "es vegetaRianuli kerZhi namdvilad vegetaRianulia?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
+    },
+    {
+      "english": "What’s the quickest way to order?",
+      "georgian": "შეკვეთა როგორ ჯობია, სწრაფად?",
+      "transliteration": "ShekveTa rogor joBia, sraafdad?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T14:31:41.108819"
     }
   ],
-  "last_updated": "2026-11-27T15:36:14.025360"
+  "last_updated": "2026-11-28T14:31:41.108819"
 }
