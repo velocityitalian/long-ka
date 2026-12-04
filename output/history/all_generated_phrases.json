@@ -25839,7 +25839,399 @@
       "transliteration": "tavs vamoždreb, nela rom iyos",
       "category": "Strength",
       "generated_at": "2026-12-03T05:36:17.970041"
+    },
+    {
+      "english": "I take my time, then act",
+      "georgian": "დრო მჭირდება, მერე ვაკეთებ",
+      "transliteration": "dro MIKRDEBA, MEra vAKETEB",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I pause, feel, and soften",
+      "georgian": "ვჩერდები, ვგრძნობ, და ვარბილებ",
+      "transliteration": "vCHERdebi, vgZHEneb, da vARbiLeb",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Balance is my daily decision",
+      "georgian": "ბალანსი ჩემი ყოველდღიური არჩევანია",
+      "transliteration": "balAnsi chemi qoveldRiuri aCevanebaa",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I don’t rush my nervous system",
+      "georgian": "ჩემს ნერვულ სისტემას არ ვაჩქარებ",
+      "transliteration": "chems neRVul sistemas ar vaaCHQAREB",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I choose repair over repetition",
+      "georgian": "შერიგებას ვირჩევ განმეორებაზე",
+      "transliteration": "shEriGebas viRchev ganMEorebaze",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I’m allowed to be both calm and focused",
+      "georgian": "მაქვს უფლება, ერთდროულად ვიყო მშვიდი და ფოკუსირებული",
+      "transliteration": "maqvs uflEba, erTdroulad viyo miSHI da fokusirebuli",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I breathe, then answer kindly",
+      "georgian": "ვსუნთქავ, მერე პასუხს რბილად ვაძლევ",
+      "transliteration": "vsunTQav, mere paSUxS rbiLAD vaZLEV",
+      "category": "Balance",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Can we set a tentative date?",
+      "georgian": "შეგვიძლია დროებით დავნიშნოთ თარიღი?",
+      "transliteration": "sheGviZlia droebiT davaSniSnoT tariRi?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Let me confirm the schedule first.",
+      "georgian": "ჯერ გრაფიკი შევამოწმოთ, გთხოვთ.",
+      "transliteration": "jer graPiki shevaaMowmoT, gTxovT.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I need a quick checklist.",
+      "georgian": "სწრაფი ჩამონათვალი მინდა, რა თქმა უნდა.",
+      "transliteration": "screprafi chamaonaTvali miMinda, ra Tqma unda.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Who’s bringing what, exactly?",
+      "georgian": "ვინ რას მოიტანს, ზუსტად?",
+      "transliteration": "vin ras moiTans, zuaKdad?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Do we have a preferred location?",
+      "georgian": "ადგილი ხომ არ გვაქვს არჩეული?",
+      "transliteration": "adgili xom ar gagvAqvs aRCeuli?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Let’s decide in five minutes.",
+      "georgian": "ხუთ წუთში გადავწყვიტოთ, რა?",
+      "transliteration": "xuT wuTSi gadavwYitSoT, ra?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I can adjust if plans change.",
+      "georgian": "თუ გეგმები შეიცვალა, შემიძლია შევცვალო.",
+      "transliteration": "tu gegmebi Seitvala, shemidiA shevcvalo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Joy arrives when I tidy one corner",
+      "georgian": "სიხარული მოდის, როცა ერთ კუთხეს ვალაგებ",
+      "transliteration": "sixarul i mod is, rotsa ert kuxtes valageb",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I feel joy when rain hits the window",
+      "georgian": "სიხარული მაქვს, როცა წვიმა ფანჯარას ედება",
+      "transliteration": "sixarul i maqvs, rotsa tsvim a p anjaras edeba",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Joy blooms from a quick thank-you",
+      "georgian": "სიხარული სწრაფი მადლობისგან იფურჩქნება",
+      "transliteration": "sixarul i swrafi madlob isgan ipurchkneb a",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I carry joy with me on errands",
+      "georgian": "სიხარული თან დამაქვს, როცა საქმეებს ვაკეთებ",
+      "transliteration": "sixarul i tan dam aqvs, rotsa saqmeebs vaketeb",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My joy spikes when a plan works",
+      "georgian": "სიხარული მიჩენს, როცა გეგმა გამომდის",
+      "transliteration": "sixarul i michens, rotsa gegma gamomdis",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I choose joy when I forgive myself",
+      "georgian": "სიხარული ვპოულობ, როცა საკუთარ თავს ვაპატიებ",
+      "transliteration": "sixarul i vpoulob, rotsa saku tar tavs vapatieb",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Joy is a deep breath after stress",
+      "georgian": "სიხარული არის ღრმა ამოსუნთქვა დაძაბულობის შემდეგ",
+      "transliteration": "sixarul i aris grma amosun tqva daZabulobis shemdeg",
+      "category": "Joy",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I trusted myself and showed up.",
+      "georgian": "მივენდე საკუთარ თავს და გამოვჩნდი.",
+      "transliteration": "mivende sakuTar Tavs da gamovchndi",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I finished strong, not perfect.",
+      "georgian": "მოვრჩი ძლიერად, არა სრულყოფილად.",
+      "transliteration": "movrchi Zlierad, ara srulqofiliad",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I made time for what matters.",
+      "georgian": "დრო გამოვუყავი იმას, რაც მნიშვნელოვანია.",
+      "transliteration": "dro gamovukavi imas, rac mniSvnelovania",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My persistence finally found the key.",
+      "georgian": "ჩემმა დაჟინებულობამ საბოლოოდ იპოვა გასაღები.",
+      "transliteration": "chemma daJinabulobam sabolood ipova gasaRebi",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I kept my promise to me.",
+      "georgian": "მე საკუთარ თავთან დადებული პირობა შევასრულე.",
+      "transliteration": "me sakuTar tavtan dadebuli piroba shevasrule",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I turned confusion into clear next steps.",
+      "georgian": "გაბნეულობა ნათელ შემდეგ ნაბიჯებად ვაქციე.",
+      "transliteration": "gabnieloba naTel shemdeg nabijebad vaqcie",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I asked for clarity, then moved.",
+      "georgian": "ვკითხე განმარტება და მერე წავედი.",
+      "transliteration": "vkiTxe ganmarteba da mere wavi",
+      "category": "Success",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My purpose is to do it right",
+      "georgian": "ჩემი მიზანია საქმე სწორად გავაკეთო",
+      "transliteration": "chemi mizania sakme sworad gavaketo",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I chase meaning, not just motion",
+      "georgian": "მიზანს ვეძებ, მხოლოდ მოძრაობას არა",
+      "transliteration": "mizans vezeb, mxolod modzraobas ara",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Today I work on what counts",
+      "georgian": "დღეს იმაზე ვმუშაობ, რაც ნამდვილად ითვლის",
+      "transliteration": "dges imaze vmuShaob, rac namdvilad itvlis",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I choose impact over busy work",
+      "georgian": "ზედმეტ აჩქარებაზე გავლენას ვარჩევ",
+      "transliteration": "zedmet aChqaraze gavlenas vArchev",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My goal is calm, honest effort",
+      "georgian": "ჩემი მიზანია მშვიდი, გულწრფელი შრომა",
+      "transliteration": "chemi mizania mshvidi, gulwrpeli shmroma",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I aim to finish tasks with pride",
+      "georgian": "მიზანი მაქვს, რომ საქმეებს სიამაყით დავასრულო",
+      "transliteration": "mizani maqvs, rom saqmeebs siaMajit davasrulo",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My purpose is to ask better questions",
+      "georgian": "ჩემი მიზანია უკეთესი კითხვების დასმა",
+      "transliteration": "chemi mizania ukeTesI kitxvebis dasma",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I feel homesick after work.",
+      "georgian": "სამსახურიდან სახლში რომ მივდივარ, მენატრება ჩემი სახლი.",
+      "transliteration": "sam-sakhuri-dan sa-khlish rom mi-vi-var, mena-treba chemi sa-khli",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "My stomach flips when you text.",
+      "georgian": "ტექსტს რომ მომწერ, გული მიჩქარდება.",
+      "transliteration": "teksts rom mom-cher, gu-li mich-kqar-da",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I’m proud of myself today.",
+      "georgian": "დღეს საკუთარ თავს ვამაყობ.",
+      "transliteration": "dghes sa-ku-tar tavs va-ma-qob",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I can’t stop smiling right now.",
+      "georgian": "ახლა ისე მეღიმება, ვერ ვჩერდები.",
+      "transliteration": "a-khla ise me-ghime-ba, ver vch’er-de-bi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I’m afraid to disappoint you.",
+      "georgian": "მეშინია, რომ თქვენ იმედს გაგიცრუებ.",
+      "transliteration": "me-shi-nia, rom tkve-n imed-s ga-gic-ru-eb",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I feel irritated by that noise.",
+      "georgian": "გამაღიზიანა იმ ხმაურმა.",
+      "transliteration": "ga-ma-gi-zi-ana im kho-maurm-a",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I’m nervous, but trying to breathe.",
+      "georgian": "ვნერვიულობ, მაგრამ ვცდილობ დავმშვიდდე.",
+      "transliteration": "vn-er-viu-lob, magram vc-dil-ob da-vmshvid-de",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "How’s my posture during training?",
+      "georgian": "როგორია ჩემი პოზა ვარჯიშის დროს?",
+      "transliteration": "rogor ia chemi poza varjishis dros?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I’m new here, what should I do?",
+      "georgian": "ახალი ვარ აქ, რა უნდა გავაკეთო?",
+      "transliteration": "akhali var akh, ra unda gavaket o?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Can we cool down properly now?",
+      "georgian": "მოდით, ახლა სწორად გავცივდეთ?",
+      "transliteration": "modit, akh a sworad gavgtsivdet?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Teach me breathing for lifting.",
+      "georgian": "მასწავლე სუნთქვა სიმძიმეების დროს.",
+      "transliteration": "mastsavle suntqva simzimeebis dros.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I want more endurance, not bulk.",
+      "georgian": "მინდა მეტი გამძლეობა, არა მასა.",
+      "transliteration": "minda met i gam dzleoba, ara masa.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "What’s a good pace for this?",
+      "georgian": "რა ტემპი არის აქ კარგი?",
+      "transliteration": "ra temp i aris akh karg i?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Can you help me with my form?",
+      "georgian": "მეხმარები, რომ სწორად ვაკეთო?",
+      "transliteration": "me khmarebi, rom sworad vaket o?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I breathe, and soften my inner voice.",
+      "georgian": "ვსუნთქავ და ვარბილებ ჩემს შიდა ხმას.",
+      "transliteration": "vSunsqhav da varbil ebem chems shida xmas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I turn setbacks into quick lessons.",
+      "georgian": "ვაქცევ მარცხს სწრაფ გაკვეთილად.",
+      "transliteration": "vaqcev marcxs tsqrap gakvetilad.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "Today I choose progress over perfection.",
+      "georgian": "დღეს პროგრესს ვარჩევ, ვიდრე სრულყოფილებას.",
+      "transliteration": "dRes progre ss varchev, vidre srulyofilebas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I let good news reach me fully.",
+      "georgian": "კარგ ამბავს გულით ვიღებ.",
+      "transliteration": "karg ambavs gulit vig eb.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I speak up kindly, not sharply.",
+      "georgian": "თავაზიანად ვამბობ, მკვეთრად კი არა.",
+      "transliteration": "t a saurianad vam bob, mkvet rad ki ara.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I tidy my space, steady my mind.",
+      "georgian": "ვალაგებ სივრცეს, ვამშვიდებ გონებას.",
+      "transliteration": "valageb sivrce s, vamshvideb gonebas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
+    },
+    {
+      "english": "I notice tension, then release it.",
+      "georgian": "ვამჩნევ დაძაბულობას, მერე ვიშვებ.",
+      "transliteration": "vamcnev daDzabulobas, me re vishveb.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T06:21:53.548700"
     }
   ],
-  "last_updated": "2026-12-03T05:36:17.970041"
+  "last_updated": "2026-12-04T06:21:53.548700"
 }
