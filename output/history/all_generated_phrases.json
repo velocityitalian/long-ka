@@ -28975,7 +28975,399 @@
       "transliteration": "qolga khom ar tsamovigho dghes?",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-12T21:02:47.877864"
+    },
+    {
+      "english": "I need to talk to a pharmacist",
+      "georgian": "აფთიაქში ფარმაცევტთან საუბარი მინდა",
+      "transliteration": "aptiaḳshi farmatsevtan saubari minda",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Is there a medicine for nausea",
+      "georgian": "არის რამე გულისრევისთვის",
+      "transliteration": "aris rame gulisrevis tvis",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Can you help me read this label",
+      "georgian": "ამ ეტიკეტს როგორ წავიკითხო, მითხარით",
+      "transliteration": "am etiket's rogór ts'avikitxo, mitxarit",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I want something gentle for my stomach",
+      "georgian": "მუცელისთვის უფრო ნაზი რამე მინდა",
+      "transliteration": "mutselistan ufro nazi rame minda",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Can I take this with food",
+      "georgian": "ეს საჭმელთან ერთად უნდა მივიღო",
+      "transliteration": "es sachmelTan ertad unda mivikʰo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "What vitamins are best for recovery",
+      "georgian": "გამოჯანმრთელებისთვის რომელი ვიტამინია საუკეთესო",
+      "transliteration": "gamotjankhvalebistvis romeli vitaminia sauketeso",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do I need a prescription for antibiotics",
+      "georgian": "ანტიბიოტიკი რეცეპტით არის საჭირო",
+      "transliteration": "antibiotiki retseptiT aris sachiro",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Tell me about your holiday customs.",
+      "georgian": "მითხარი, როგორი აქვს თქვენს დღესასწაულს ჩვეულებები.",
+      "transliteration": "mitxari, rogori aqvs tkvens dghesastsauls cheveulebebi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I love how people bless the bread.",
+      "georgian": "მომწონს, როგორ ლოცავენ პურს.",
+      "transliteration": "momwons, rogori locaven purs",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do you serve tea with sweets first?",
+      "georgian": "პირველად ჩაის ხომ არ სვამთ ტკბილეულთან ერთად?",
+      "transliteration": "pirvelad caits hom ar svam t k bileulotan ertad",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Guests usually take shoes off, right?",
+      "georgian": "ხომ არ არის მიღებული სახლში ფეხსაცმლის გაწდა?",
+      "transliteration": "khom ar aris mighe bul i sakhls hi pez sasml is gad a",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I notice you greet with both respect.",
+      "georgian": "ვატყობ, რომ მისალმება დიდ პატივს მოაქვს.",
+      "transliteration": "v atq ob, rom misalmeba did pativs moaqvs",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "This festival sounds full of faith and music.",
+      "georgian": "ეს ფესტივალი სავსეა რწმენით და მუსიკით.",
+      "transliteration": "es fest ival i savsea r c m enit da musik it",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do families sing while preparing food?",
+      "georgian": "საოჯახო სიმღერას ხომ არ ამზადებთ საჭმლის დროს?",
+      "transliteration": "saojaxo simgeras hom ar amzadebt sachm lis dros",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Is the cheese salty or mild?",
+      "georgian": "ჩართული ყველი მარილიანია თუ უფრო ნაზი?",
+      "transliteration": "chartuli qveli mariliaani a tu ufro nazi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "How long will it take for pickup?",
+      "georgian": "რამდენ ხანში იქნება მზად, გთხოვთ, წასაღებად?",
+      "transliteration": "ramden khanshi iqneba dzmats, gtgyovt, tsasagzebad?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Can I get it without the crust?",
+      "georgian": "შემიძლია ამის გაკეთება ცომის გარეშე, გთხოვთ?",
+      "transliteration": "shemidzlia amis gaketeba tsomis gareShe, gtgyovt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do you have hot tea, please?",
+      "georgian": "ცხელი ჩაი გაქვთ, გთხოვთ?",
+      "transliteration": "tskheli chai gkavt, gtgyovt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "What wine pairs best with khinkali?",
+      "georgian": "რომელი ღვინო უხდება ყველაზე კარგად ხინკალს?",
+      "transliteration": "romeli gvino ukhdeba yvelaze kargad xinkals?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Could we split one dish between us?",
+      "georgian": "შეგიძლიათ ერთი კერძი ორზე გაგვინაწილოთ?",
+      "transliteration": "shegidziat erti kerdzi orze gagvinatsilot?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do you have vegetarian dumplings today?",
+      "georgian": "დღეს ხინკალი ვეგეტარიანულად გაქვთ?",
+      "transliteration": "dghes xinkali vegetar ianulad gkavt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I listen to a calm song",
+      "georgian": "დილას მშვიდ სიმღერას ვუსმენ,",
+      "transliteration": "dilas mshvid simgheras vusemen,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I write one sentence for today",
+      "georgian": "ერთ წინადადებას ვწერ დღისთვის,",
+      "transliteration": "ert winadadebas vcer dgistvis,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I make my desk ready first",
+      "georgian": "ჯერ მაგიდას ვაწყობ მოწესრიგებულად,",
+      "transliteration": "jer magidas vawyob moch'esrigebulad,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I check messages, then close the app",
+      "georgian": "შეტყობინებებს ვამოწმებ, მერე აპს ვხურავ,",
+      "transliteration": "shetk'ovninebse vampsmob, mere aps vkhurav,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I take five slow breaths before work",
+      "georgian": "სამუშაომდე ხუთ ნელ სუნთქვას ვაკეთებ,",
+      "transliteration": "samush'aomde khut n’el suntqvas vaketeb,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I choose one priority, not ten",
+      "georgian": "ერთ მთავარ საქმეს ვირჩევ, არა ათს,",
+      "transliteration": "ert mthavar saqmes virchev, ara aats,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I do a quick bathroom reset",
+      "georgian": "აბაზანაში ცოტა ვალაგებ და ვბრუნდები,",
+      "transliteration": "abazanashi dz'ot'a vlag'eb da vbrundebi,",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I come back to my breath, slowly.",
+      "georgian": "მე ჩემს სუნთქვას ვუბრუნდები, ნელა.",
+      "transliteration": "me chems suntqvas vubrundebi, NELA",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "My calm is waiting underneath everything.",
+      "georgian": "ჩემი სიმშვიდე ყველაფრის ქვეშ დგას.",
+      "transliteration": "chemi simshvide yvelafris qves dgas",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I don’t rush my feelings anymore.",
+      "georgian": "აღარ ვაჩქარებ ჩემს გრძნობებს.",
+      "transliteration": "agar vaachqareb chems grdznoebs",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "This moment can be enough, right now.",
+      "georgian": "ეს მომენტი შეიძლება უკვე საკმარისი იყოს, ახლავე.",
+      "transliteration": "es momenti sheidzleba ukve sakmarisi iyos, AKHLAVE",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I let my shoulders rest here.",
+      "georgian": "მხრები აქ დავასვენო.",
+      "transliteration": "mkhrebi AKH davasveno",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I choose kindness, even to my mind.",
+      "georgian": "კეთილგანწყობას ვარჩევ, ჩემს გონებასაც კი.",
+      "transliteration": "ketilganzganebas varchev, chems gonebasats ki",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I soften the grip, and relax.",
+      "georgian": "ვიშვებ შეკავებას და ვმშვიდდები.",
+      "transliteration": "vishveb shekavebas da vmsuviddebi",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I need an aisle seat, please.",
+      "georgian": "აილის ადგილი მჭირდება, გთხოვთ.",
+      "transliteration": "ailis adgili mchirdeba, gTxovt.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "How much is a taxi to center?",
+      "georgian": "რამდენია ტაქსი ქალაქის ცენტრამდე?",
+      "transliteration": "ramdenia taksi qalaqis centramde?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Is there a currency exchange nearby?",
+      "georgian": "არის ვალუტის გაცვლის ადგილი ახლოს?",
+      "transliteration": "aris valutis gacvlis adgili alos?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do you have a wheelchair available?",
+      "georgian": "შეგიძლიათ ინვალიდის ეტლი მომცეთ?",
+      "transliteration": "SegiZliaT invalIdis etli momcet?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "My passport is in my bag.",
+      "georgian": "პასპორტი ჩანთაში მაქვს.",
+      "transliteration": "pasporti cHantashi maqvs.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Which terminal is for my flight?",
+      "georgian": "რომელ ტერმინალშია ჩემი ფრენა?",
+      "transliteration": "romel termin al n a a chemi frena?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I want to buy travel insurance.",
+      "georgian": "მინდა სამოგზაურო დაზღვევა ვიყიდო.",
+      "transliteration": "minda samogza uro dazRveva viyido.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Can I set a daily spending limit?",
+      "georgian": "შეგიძლია დამიწესო დღიური საკომისიო ლიმიტი?",
+      "transliteration": "Shegidzlia damidzeSo dgiuri sakomisio limit’i?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Where do you keep my statements online?",
+      "georgian": "სად ინახავთ ჩემი ამონაწერები ონლაინში?",
+      "transliteration": "Sad inakhavt chemi anotsberebi onlainshi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "I need help with online banking login.",
+      "georgian": "მჭირდება დახმარება ონლაინ ბანკში შესვლასთან დაკავშირებით.",
+      "transliteration": "Mchirdeba daxmareba onlain bankshi shesvlastan dakavshirebit.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "How do I report a lost card?",
+      "georgian": "როგორ მოვახსენო დაკარგული ბარათის შესახებ?",
+      "transliteration": "Rogor movatskhado dakarguli baratis shetotsheb?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Is there a card replacement fee?",
+      "georgian": "ბარათის ხელახლა დამზადება ხომ არ ღირს დამატებით?",
+      "transliteration": "Baratis khelakhla damzadzeba khom ar ghirs damatebit?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Can I lock my card right now?",
+      "georgian": "შეგიძლიათ ახლა დაბლოკოთ ჩემი ბარათი?",
+      "transliteration": "Shegidzliat akhla dablock’ot chemi barati?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Do you offer bill pay from my account?",
+      "georgian": "ანგარიშიდან გადასახადების გადახდას თუ აკეთებთ?",
+      "transliteration": "Angarishidangadasakhadebis gadakhdas tu akeTebt?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Choose reflection over instant reactions.",
+      "georgian": "აირჩიე დაფიქრება, ვიდრე მყისიერად რეაგირება.",
+      "transliteration": "aich'ie dak'ik'reba, vidre m'kisierad reagireba.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Decide, then act with intention.",
+      "georgian": "გადაწყვიტე და მერე იმოქმედე მიზანმიმართულად.",
+      "transliteration": "gadats'ydiete da mere imoqmede mizanmimartulad.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Let your yes mean yes.",
+      "georgian": "ნება დათმე იყოს ჭეშმარიტი, როცა ამბობ კი.",
+      "transliteration": "neba dat'me iyos ch'eshmariti, rodesats amabob ki.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Honest effort beats perfect talk.",
+      "georgian": "მართალი ძალისხმევა სჯობს ლამაზ ლაპარაკს.",
+      "transliteration": "mart'ali dzalisxmeva sjobs lazam laaparaks.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Make room for other perspectives.",
+      "georgian": "სხვა თვალსაზრისისთვის ადგილი დატოვე.",
+      "transliteration": "sxva tvalsazrisistvis adgili datove.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Keep promises to yourself too.",
+      "georgian": "თავის თავსაც გაუკეთე დაპირება და შეასრულე.",
+      "transliteration": "tavis tavasts gauket'e dap'ireba da sheasrule.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
+    },
+    {
+      "english": "Learn to forgive, slowly and truly.",
+      "georgian": "ისწავლე პატიება, ნელა და გულწრფელად.",
+      "transliteration": "iswavle p'at'ieba, nela da gulwrfelad.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T20:21:58.485223"
     }
   ],
-  "last_updated": "2026-12-12T21:02:47.877864"
+  "last_updated": "2026-12-13T20:21:58.485223"
 }
