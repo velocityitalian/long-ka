@@ -30151,7 +30151,399 @@
       "transliteration": "tsin ra nISHani unda davinakho?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Let’s make room for everyone to join.",
+      "georgian": "მოდი ყველასთვის ადგილი გავაჩინოთ.",
+      "transliteration": "modi QVELASISTvis adgili gavaChinOt",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’m so happy you came, truly.",
+      "georgian": "ძალიან მიხარია, რომ მოხვედი, მართლა.",
+      "transliteration": "DZalian mixaria, rom moxvedi, mARTla",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "No worries, we’ll have fun anyway.",
+      "georgian": "ნუ ნერვიულობ, მაინც გვექნება კარგი დრო.",
+      "transliteration": "nu nerviulob, mainc gueqneba kargi DRO",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Who wants the first toast, me or you?",
+      "georgian": "ვინ ამბობს პირველ სადღეგრძელოს, მე თუ შენ?",
+      "transliteration": "vin ambobs pirvel sadgEdgegRelo-s, me tu shen",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Tell me your highlight of today.",
+      "georgian": "მითხარი, რა იყო დღეს ყველაზე კარგი?",
+      "transliteration": "miTxari, ra iyo dRes yvelaze kargi",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Let’s switch songs, I need a change.",
+      "georgian": "მოდი შევცვალოთ სიმღერა, მჭირდება ახალი.",
+      "transliteration": "modi shevCvalot simgEra, mchirdeba axali",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I brought candles, let’s light them together.",
+      "georgian": "სანთლები მოვიტანე, ერთად ავანთოთ.",
+      "transliteration": "santlebi movitanE, erTad avanToT",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’m in, with clear expectations.",
+      "georgian": "მე ვარ ჩართული, მკაფიო მოლოდინებით.",
+      "transliteration": "me var chartuli, mkap'io molodinebit.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "That’s tempting, but I need proof.",
+      "georgian": "ეს მაცდურია, მაგრამ მტკიცებულება მჭირდება.",
+      "transliteration": "es macduria, magram mt'kicebuleba mk'irdeba.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I hear you, and I can adjust.",
+      "georgian": "გისმენ, და შემიძლია მოვარგო.",
+      "transliteration": "gismen, da shemidzlia movargo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Let’s do it, but keep it flexible.",
+      "georgian": "მოდით გავაკეთოთ, მაგრამ მოქნილი დარჩეს.",
+      "transliteration": "modit gavaketot, magram moknili dashrdes.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I agree, and I’ll take responsibility.",
+      "georgian": "ვეთანხმები, და პასუხისმგებლობას ავიღებ.",
+      "transliteration": "vetanxmebi, da pasuxismgeblobas avigheb.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’m not comfortable with that wording.",
+      "georgian": "არ მიწყობს, ასე რომ გამოითქვას.",
+      "transliteration": "ar miw yobs, ase rom itoqvas.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Sounds good, but I want options.",
+      "georgian": "კარგად ჟღერს, მაგრამ ალტერნატივები მინდა.",
+      "transliteration": "kargad jghers, magram alternativ ak'i minda.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I don’t need to rush to be strong.",
+      "georgian": "არ მჭირდება ჩქარობა, რომ ძლიერი ვიყო.",
+      "transliteration": "ar mchirdeba chqaroba, rom dzlieri viyo.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I protect my energy like it matters.",
+      "georgian": "მე ვიცავ ჩემს ენერგიას, როგორც ეს მნიშვნელოვანია.",
+      "transliteration": "me vitsav chems energias, rogorc es mnishvnelovania.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Strength is doing the boring thing.",
+      "georgian": "ძალა არის მოსაწყენი საქმის გაკეთება.",
+      "transliteration": "dzala aris moscqari sakmis gaketeba.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I stand up for my needs, calmly.",
+      "georgian": "მე ვდგები ჩემი საჭიროებების დასაცავად, მშვიდად.",
+      "transliteration": "me vdgebi chemi sachiroebebis dasatsavad, mshvidad.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "One honest conversation can shift everything.",
+      "georgian": "ერთი გულწრფელი საუბარი ყველაფერს ცვლის.",
+      "transliteration": "erti gulwrfeli saubari yvelafers tsvlis.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I keep my promises to myself today.",
+      "georgian": "დღეს საკუთარ თავს ვუსრულებ პირობას.",
+      "transliteration": "dges saku tar tsavs vusruleb pirobas.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I choose rest without guilt, today.",
+      "georgian": "დღეს დასვენებას ვარჩევ, დანაშაულის გარეშე.",
+      "transliteration": "dges dasvenebas varchev, danashualis gare she.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Tell me what you’re craving lately.",
+      "georgian": "მითხარი, რას გინდა ახლა ყველაზე მეტად.",
+      "transliteration": "mitxari, ras ginda aKLAve yvelaze metad",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I like spending time with you.",
+      "georgian": "მიყვარს შენთან დროის გატარება.",
+      "transliteration": "miyvarS SHENtan drois gatOrebA",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Come over, I’ll make something warm.",
+      "georgian": "მოდი, რამეს გავაკეთებ, თბილი იქნება.",
+      "transliteration": "mOdi, rames gavaketEB, TBILI iqneba",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Let’s take it slow, just us.",
+      "georgian": "მოდუნებულად, ნელა, უბრალოდ ჩვენ.",
+      "transliteration": "modunebulad, nela, martoTu CHVEN",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I want your honest opinion.",
+      "georgian": "მართლა მაინტერესებს შენი გულწრფელი აზრი.",
+      "transliteration": "martla mainteresdeba SHENi gulwrfeli aZri",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Your eyes make me forget everything.",
+      "georgian": "შენი თვალები ყველაფერს მაძალებს.",
+      "transliteration": "SHENi Tvalebi yvelafers maZaLebs",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Let’s share dessert, then talk.",
+      "georgian": "დესერტი გავიზიაროთ, მერე ვილაპარაკოთ.",
+      "transliteration": "deserti gaviZiarot, merE vilaparaKoT",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Hope is my first thought today.",
+      "georgian": "იმედი ჩემი პირველი აზრია დღეს.",
+      "transliteration": "imedi chemi p'irveli azria dghes.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I let hope lead, even slowly.",
+      "georgian": "იმედი მივუშვი წინ, თუნდაც ნელა.",
+      "transliteration": "imedi mivushvi tsin, tundats nela.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I reach for hope, then breathe.",
+      "georgian": "იმედს ვიწვდი ხელს, მერე ვსუნთქავ.",
+      "transliteration": "imeds vits'vdi khel-s, mere v'sunsq'av.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Tonight, I choose hope over noise.",
+      "georgian": "დღეს ღამით, იმედს ვარჩევ ხმაურზე.",
+      "transliteration": "dges gamit, imeds varch'ev khmaurze.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Hope helps me take the next step.",
+      "georgian": "იმედი მეხმარება შემდეგი ნაბიჯი გადავდგა.",
+      "transliteration": "imedi mekhmareba shemdegi nabiji gadavdg a.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I keep hope when plans wobble.",
+      "georgian": "იმედს ვინარჩუნებ, როცა გეგმები ირყევა.",
+      "transliteration": "imeds vinach'ereb, rodesats g'egmebi irq'ev a.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Even uncertainty, I stay hopeful.",
+      "georgian": "არ ვიცი, მაგრამ იმედიანად ვრჩები.",
+      "transliteration": "ar vitsi, magram imedianad vts'ebi.",
+      "category": "Hope",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Text me when you land, please.",
+      "georgian": "მომწერე, როცა ჩამოხვალ, გთხოვ.",
+      "transliteration": "momtsere, rodesats gamokhav, gtxov",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Send a voice message, please.",
+      "georgian": "გთხოვ, გამომიგზავნე ხმოვანი შეტყობინება.",
+      "transliteration": "gtxov, gamomigzavne khmovani shetqobineba",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "What time does it start?",
+      "georgian": "რომელ საათზე იწყება?",
+      "transliteration": "romel saatsa da itsqeba?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Can you share your location by SMS?",
+      "georgian": "შენი მდებარეობა SMS-ზე გამომიგზავნე.",
+      "transliteration": "sheni mdebareoba SMS-ze gamomigzavne",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Call me, I just got out.",
+      "georgian": "დარეკე, ახლახან გამოვედი.",
+      "transliteration": "darekhe, akhalaxan gamovedi",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I can hear you, go ahead.",
+      "georgian": "გისმენ, გააგრძელე.",
+      "transliteration": "gismen, gaagrdzele",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’ll message you the details.",
+      "georgian": "დეტალებს მოგწერ, მალე.",
+      "transliteration": "detalebs mogtsher, male",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Thank you, I’m ready to let it go.",
+      "georgian": "გმადლობ, მზად ვარ დავუშვა ეს.",
+      "transliteration": "gmadlob, MADzvar var davusha es",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I don’t want revenge, I want peace.",
+      "georgian": "შურისძიება აღარ მინდა, მშვიდობა მინდა.",
+      "transliteration": "shurisDzIEba aRar minda, MSHvidoba minda",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Can we forgive without rehashing everything?",
+      "georgian": "შეგვიძლია პატიება, თავიდან ყველაფრის გახსენების გარეშე?",
+      "transliteration": "shegviZlia PATIEBA, tadan yvelafris gakhsenebis gareSe",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "You hurt me, and I’m choosing mercy.",
+      "georgian": "მტკივა, მაგრამ წყალობას ვარჩევ.",
+      "transliteration": "mtkivia, magram tsqialobas varchev",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Let’s be honest, then move gently.",
+      "georgian": "იყავი გულწრფელი, მერე ნელა გავაგრძელოთ.",
+      "transliteration": "yavi GULWRpHeli, MERE nELa gavagrdZlot",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’m not erasing it, I’m releasing it.",
+      "georgian": "არ ვშლი, უბრალოდ ვუშვებ.",
+      "transliteration": "ar vSHli, mere vushveb",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I can forgive, but I’ll need time.",
+      "georgian": "პატიება შემიძლია, მაგრამ დრო მჭირდება.",
+      "transliteration": "PATIEBA shemiZlia, magram dro mkirdeba",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Same, I’m so tired today",
+      "georgian": "ზუსტად, მეც ძალიან დავიღალე დღეს",
+      "transliteration": "ZUSTAD, mec ZALIAN davIKALe dghes",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I can’t believe they did that",
+      "georgian": "არ მჯერა, ეგ როგორ გაბედეს",
+      "transliteration": "AR mJERA, eg rogOR gabedes",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Relax, it’ll be fine, trust me",
+      "georgian": "მშვიდად, ყველაფერი კარგად იქნება, დამიჯერე",
+      "transliteration": "MISVIDAD, yovELIfer kargad ibNEba, daMIdJERE",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "That’s actually crazy, for real",
+      "georgian": "ეს მართლა ჭკუიდან გადარია",
+      "transliteration": "ES MARTla CHKuIdan gadARia",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "Don’t make excuses, just say it",
+      "georgian": "საბაბები ნუ მოიგონე, უბრალოდ თქვი",
+      "transliteration": "SABABebi nu mOINone, prostu tKVI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "I’m late because traffic is chaos",
+      "georgian": "გვიან ვარ, საცობი სრული ქაოსია",
+      "transliteration": "GVian VAR, SACOBI SRULI KAosia",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
+    },
+    {
+      "english": "He talks big, but doesn’t deliver",
+      "georgian": "დიდს ამბობს, მაგრამ ბოლომდე არ აკეთებს",
+      "transliteration": "DIDS AMBIS, magRAM BoloMde ar akeTebs",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T16:20:11.666076"
     }
   ],
-  "last_updated": "2026-12-16T01:34:05.296027"
+  "last_updated": "2026-12-16T16:20:11.666076"
 }
