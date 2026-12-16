@@ -29759,7 +29759,399 @@
       "transliteration": "pormas vtsvl i, gzavnil's vitoveb.",
       "category": "Creativity",
       "generated_at": "2026-12-14T23:24:27.766710"
+    },
+    {
+      "english": "Is Wi-Fi free for guests?",
+      "georgian": "Wi-Fi უფასოა სტუმრებისთვის?",
+      "transliteration": "Wi-Fi upasoa stumrebistvis?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "What time is breakfast ending?",
+      "georgian": "რამდენ საათამდეა საუზმე?",
+      "transliteration": "ramden saaatamdeaa sauzme?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Do you have a guest laundry?",
+      "georgian": "გაქვთ სამრეცხაო სტუმრებისთვის?",
+      "transliteration": "gaqvt samretsxao stumrebistvis?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Can I get a quiet room key?",
+      "georgian": "შემიძლია მშვიდი ნომრის გასაღები?",
+      "transliteration": "shemdzlia miksndi nomris gasaghebi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Is there an evening reception desk?",
+      "georgian": "საღამოსაც გაქვთ მომსახურება წინა ფრონტზე?",
+      "transliteration": "sagamostac gaqvt momsakhureba tsina frontze?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Do you accept packages for delivery?",
+      "georgian": "შეგიძლიათ ამანათების მიღება, მიწოდებისთვის?",
+      "transliteration": "shegidzliaT amanat-ebis miReba, miwodebistvis?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Where can I safely park overnight?",
+      "georgian": "სად შეიძლება ღამით უსაფრთხოდ გაჩერება?",
+      "transliteration": "sad sheidzleba ghameit usafrthxod gacherba?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I slow down and feel safe",
+      "georgian": "მე ნელა ვხედავ და თავს უსაფრთხოდ ვგრძნობ",
+      "transliteration": "me NELA vKHEdAV da Tavs usAfRThod vGRDzob",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I notice what makes me glow",
+      "georgian": "ვამჩნევ, რა მაიძულებს შინაგანად რომ გავანათო",
+      "transliteration": "vamCHNEV, ra maIDZulebs SHINaganad rom gavanAtO",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I choose hope, even on hard days",
+      "georgian": "იმ რთულ დღეებშიც იმედს ვარჩევ",
+      "transliteration": "im rTUL dGEebSIC imeDs vARCHev",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "My home feels lighter today",
+      "georgian": "ჩემი სახლი დღეს უფრო მსუბუქად მეჩვენება",
+      "transliteration": "Chemi saKHLi dGhes upro msUbUqad meTscheUliba",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I let my pace be enough",
+      "georgian": "ჩემს ტემპს ვაძლევ უფლებას, იყოს საკმარისი",
+      "transliteration": "Chems TEMps vAzdlev uPLEbas, iyos saKMAriSi",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I drink water, then smile",
+      "georgian": "წყალს ვსვამ და მერე ღიმილი მოდის",
+      "transliteration": "TSkALs vsvam da meRE giMILI MODis",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I thank one person sincerely",
+      "georgian": "ერთ ადამიანს გულწრფელად ვუხდი მადლობას",
+      "transliteration": "ert aDamians gULtsRpe-Lad vukhdi maDLobas",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Hello! How’s your day going, really?",
+      "georgian": "გამარჯობა! როგორ მიდის შენი დღე, მართლა?",
+      "transliteration": "gamardjoba! rogor midis SHENI dGE, martla?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Nice to meet you, what brought you here?",
+      "georgian": "სასიამოვნოა თქვენი გაცნობა, რამ მოგიყვანათ აქ?",
+      "transliteration": "sasiamovnoa tkveni gacnoba, ra mogiyvanat aq?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I’m new here, welcome to my world.",
+      "georgian": "ახლა დავიწყე აქ ცხოვრება, გამარჯობა და კეთილი იყოს ჩემი მხარეც.",
+      "transliteration": "akhla davitsye aq tsxovreba, gamardjoba da kETILI yofos chemi mxarec.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "That’s a great smile, hello again!",
+      "georgian": "რა კარგი ღიმილია, გამარჯობა კიდევ!",
+      "transliteration": "ra kargi GIMILIA, gamardjoba kidev!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Sorry to interrupt, can I say hello?",
+      "georgian": "მაპატიეთ, რომ შეგაწყვეტინეთ, შეიძლება მოგესალმოთ?",
+      "transliteration": "mapatieT, rom shegaptskvetinet, sheidzleba mogesalmot?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Do you prefer formal greetings or casual?",
+      "georgian": "უფრო ოფიციალურად მისალმობთ თუ უბრალოდ, ჩვეულებრივ?",
+      "transliteration": "ufro opicialurad misalmobT tu prostu, chveulebriv?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I like your vibe, let’s chat briefly.",
+      "georgian": "მომწონს თქვენი განწყობა, მოდი ცოტა ვისაუბროთ.",
+      "transliteration": "moms ons tkveni ganwyoba, modi cota Visaubrot.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I can wait, no pressure.",
+      "georgian": "შეგიძლია დაველოდო, ზეწოლას არ ვიტყვი.",
+      "transliteration": "Shegidzlia DavelodE, zetsrolas ar vitq'vi.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Go ahead, I’ll follow your pace.",
+      "georgian": "წადი, მე შენს ტემპს მივყვები.",
+      "transliteration": "tsadi, me shens temp's mivk'vebi.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Take your time, I’m not upset.",
+      "georgian": "დრო გქონდეს, არ ვნერვიულობ.",
+      "transliteration": "dro gqondes, ar vnerviuliob.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I’m cool, just finish when ready.",
+      "georgian": "კარგად ვარ, უბრალოდ როცა მზად იქნები დასრულე.",
+      "transliteration": "kargad var, ts'just rodesats mzad iq'nebi daasrule.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "We’ll handle it calmly, stepwise.",
+      "georgian": "მოვაგვარებთ მშვიდად, ნაბიჯ-ნაბიჯ.",
+      "transliteration": "movagvarebt mshvidad, nabij-nabij.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Wait, let me read this fully.",
+      "georgian": "მომეცა დრო, მთლიანად წავიკითხო.",
+      "transliteration": "momesA dro, mTlianad ts'avikitx'o.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I can pause here, take it slow.",
+      "georgian": "აქ შევჩერდები, ნელა გააგრძელე.",
+      "transliteration": "aq shech'erdebi, nela gaaagrdzele.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I trust my inner voice today.",
+      "georgian": "დღეს ჩემს შინაგან ხმას ვენდობი.",
+      "transliteration": "dGes chems shinagan khmas ven do bi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Let Georgian invite me, not intimidate me.",
+      "georgian": "ბღეანურს ენას კი არა, ქართულს ვიწვევ, რომ გამიღიმოს.",
+      "transliteration": "bghleanurs enas ki ara, kartuls vivsev, rom gamighimos",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I write one line, and I move.",
+      "georgian": "ერთ ხაზს ვწერ, მერე ნაბიჯს ვდგამ.",
+      "transliteration": "ert khazs vwer, mer'e nabijs vdam",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Sing it softly, then say it.",
+      "georgian": "რბილად იმღერე, მერე თქვი ეს სიტყვები.",
+      "transliteration": "rbilad imghere, mere tqvi es sitqvebi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Small curiosity, big momentum in me.",
+      "georgian": "მცირე ცნობისმოყვარეობაც დიდ იმპულსს მაძლევს.",
+      "transliteration": "mtsire tsno bizmoyvareobats did impuls ts ma dzlevs",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I ask, then I thank them.",
+      "georgian": "ვკითხავ და მერე მადლობას ვუხდი.",
+      "transliteration": "vkitkhav da mere madlobas vukhdi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I borrow courage from my own pace.",
+      "georgian": "ჩემსავე ტემპს ვეყრდნობი და ვაგრძელებ.",
+      "transliteration": "chEm savE tEm ps veyrdnobi da vagrZeleb",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I have sudden confusion, I need help.",
+      "georgian": "მოულოდნელად დავიბენი, მჭირდება დახმარება.",
+      "transliteration": "Moulodnelad davibeni, midchirdeba daxmareba.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "My blood pressure feels dangerously high.",
+      "georgian": "ჩემი წნევა საშიშად მაღალია.",
+      "transliteration": "Chemi tsneva sashi-shad maRalia.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I think I’m having a stroke, fast.",
+      "georgian": "ვფიქრობ, ინსულტი მაქვს, სწრაფად.",
+      "transliteration": "Vfikrob, insult i maqvs, srAFad.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "My speech is slurred, I’m scared.",
+      "georgian": "ლაპარაკი მებლანტება, მეშინია.",
+      "transliteration": "Laparaki meblantdeba, meshini-a.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I feel extreme weakness in my legs.",
+      "georgian": "ფეხებში უკიდურესი სისუსტე მაქვს.",
+      "transliteration": "Pekhebshi ukiduresi sisuste maqvs.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Help, I can’t stop vomiting.",
+      "georgian": "დახმარება, ღებინება ვერ შევაჩერე.",
+      "transliteration": "Daxmareba, ghebina ver sheachere.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I’m vomiting blood, please call now.",
+      "georgian": "სისხლს ვღებინებ, გთხოვთ ახლავე დარეკეთ.",
+      "transliteration": "Siskhls vghebini, gtovt a hazlave dareket.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I water plants, then exhale.",
+      "georgian": "ვრწყავ მცენარეებს, მერე ვისვენებ.",
+      "transliteration": "vrtsqav mtsenareebs, mere visveneb",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I journal for five quiet minutes.",
+      "georgian": "ხუთ წუთს ვიჩერებ და ვწერ დღიურს.",
+      "transliteration": "khut tsutsts vicherab da vts'er dgiurs",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I read one chapter, no rushing.",
+      "georgian": "ერთ თავს ვკითხულობ, ჩქარობის გარეშე.",
+      "transliteration": "ert tavs vkitkhulob, chir'kobis gare",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I try a crossword with tea.",
+      "georgian": "კროსვორდს ვავსებ ჩაისთან ერთად.",
+      "transliteration": "krosvords vavs-eb tsais tan ertad",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I fix something small, just to save.",
+      "georgian": "პატარა რამეს ვაკეთებ, რომ გადამარჩინოს.",
+      "transliteration": "patara rames vake-teb, rom gademarchinos",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I play with clay, no expectations.",
+      "georgian": "თიხასთან ვთამაშობ, მოლოდინის გარეშე.",
+      "transliteration": "tikhastan vt'amashob, molodinis gare",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I go swimming and leave the phone.",
+      "georgian": "ვცურავ და ტელეფონს ვტოვებ.",
+      "transliteration": "vtsurav da telefon's v tov-eb",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Which road goes to that neighborhood?",
+      "georgian": "რომელი გზა მიდის იმ უბანში?",
+      "transliteration": "romeli gza midis im uBAnshi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Can you help me with the turn?",
+      "georgian": "მიშველეთ, სად გადავუხვიო?",
+      "transliteration": "misvelet, sad gadavukhvio?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Is there a shorter way nearby?",
+      "georgian": "აქვე მოკლე გზა ხომ არ არის?",
+      "transliteration": "akhve mokle ga za khom ar aris?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "How do I get there from here?",
+      "georgian": "როგორ მივიდე აქედან იქამდე?",
+      "transliteration": "rogor mivide akedan iqamde?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "I might be lost, please confirm.",
+      "georgian": "ვგონებ, დავიბენი, დამიდასტურეთ.",
+      "transliteration": "vgoneb, davibeni, damIDasturet.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "Do I pass a pharmacy first?",
+      "georgian": "პირველად აფთიაქს ხომ არ ჩავუვლი?",
+      "transliteration": "pirvelad aPThiaks khom ar chavuvli?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
+    },
+    {
+      "english": "What do I look for ahead?",
+      "georgian": "წინ რა ნიშანი უნდა დავინახო?",
+      "transliteration": "tsin ra nISHani unda davinakho?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T01:34:05.296027"
     }
   ],
-  "last_updated": "2026-12-14T23:24:27.766710"
+  "last_updated": "2026-12-16T01:34:05.296027"
 }
