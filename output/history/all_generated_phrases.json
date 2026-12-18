@@ -30935,7 +30935,399 @@
       "transliteration": "chemi foKUSia aris uKUKavSHiris moSMena",
       "category": "Purpose",
       "generated_at": "2026-12-17T11:56:22.958860"
+    },
+    {
+      "english": "Joy arrives when I sing softly",
+      "georgian": "სიხარული მოდის, როცა ჩუმად ვიმღერებ",
+      "transliteration": "sixaruli modis, roca CHUMAD vIMღerEb",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I feel joy seeing sunrise colors",
+      "georgian": "სიხარული მიბრუნდება დილის მზის ფერების ნახვით",
+      "transliteration": "sixaruli mibrundeba DILIS mzis FEREBIS nakvit",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "My joy grows from a handmade note",
+      "georgian": "ჩემს სიხარულს ზრდის ხელით დაწერილი პატარა ჩანაწერი",
+      "transliteration": "chems sixaruls zrdis hELit datserili patara CHANACERI",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "A fresh sheet makes me smile",
+      "georgian": "სუფთა თეთრი ფურცელი მე ღიმილს მჩენს",
+      "transliteration": "SUPTHA TEthri PURceli me GHimils mCHens",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Joy is choosing the long way home",
+      "georgian": "სიხარულია, როცა სახლში უფრო გრძელ გზას ვირჩევ",
+      "transliteration": "sixarulia, roca sakhLIS ufro GRZEL gZAS viRchev",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I get joy from organizing my shelf",
+      "georgian": "სიხარულია, როცა თაროს ვალაგებ და ვალაგებ გულით",
+      "transliteration": "sixarulia, roca THAROS vaLageb da vaLageb gulit",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Joy shows up in clean laundry",
+      "georgian": "სიხარულია სუფთა რეცხილი და მისი სურნელი",
+      "transliteration": "sixarulia supTA reXcili da mis sURneli",
+      "category": "Joy",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "What’s the class schedule today?",
+      "georgian": "დღეს რა გაკვეთილების გრაფიკია?",
+      "transliteration": "Dghes ra gakveTilobis graPrikia?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I’d like to learn proper warm-up moves.",
+      "georgian": "მინდა გავიგო სწორად როგორ გავაკეთო გახურება.",
+      "transliteration": "MindA gavigo sworad rogOr jak gAkETO gavhurEba.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Can we focus on technique today?",
+      "georgian": "დღეს ტექნიკაზე გავამახვილოთ ყურადღება, შეიძლება?",
+      "transliteration": "Dghes teKnikaze gavamakViloto aGnCareba, shesadzlebelia?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "How do I use the elliptical correctly?",
+      "georgian": "ელიფსიდს როგორ ვიყენებ სწორად?",
+      "transliteration": "ElipSids rogor viyeneb sworad?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "My breathing gets messy during workouts.",
+      "georgian": "ვარჯიშის დროს სუნთქვა მერევა.",
+      "transliteration": "VarjiShis dros suNtkva merEva.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "What should I do if I feel pain?",
+      "georgian": "თუ ტკივილი დამეწყო, რა ვქნა?",
+      "transliteration": "Tu tKiviLi damedyo, ra vqna?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Can you check my squat depth?",
+      "georgian": "ჩემი ჩაჯდომის სიღრმე შეამოწმეთ, გთხოვთ.",
+      "transliteration": "Chemi cajdoMis siRrme sheaMovMet, gTxovt.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Where do I submit requests?",
+      "georgian": "სად შევიტანო მოთხოვნები?",
+      "transliteration": "sad shevitanO moTxovnebI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Can I use the conference room now?",
+      "georgian": "ახლა შემიძლია საკონფერენციო ოთახით სარგებლობა?",
+      "transliteration": "akLa shemZlia samkonferenCio oTaxit sargebloba?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Is there a quiet corner here?",
+      "georgian": "აქ მშვიდი კუთხე თუ არის?",
+      "transliteration": "aq mshvidi kuTxe Tu aris?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "My laptop won't connect to Wi-Fi.",
+      "georgian": "ჩემს ლეპტოპს Wi-Fi არ უკავშირდება.",
+      "transliteration": "chems leptops Wi-Fi ar ukaVShirdeba",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Could you refill my toner, please?",
+      "georgian": "შეგიძლიათ ჩემი ტონერი შეავსოთ, გთხოვთ?",
+      "transliteration": "shegiZliaT tKveni tONeri sheaVsoT, gTxovt?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Where is the package drop-off?",
+      "georgian": "სად მივიტანო ამანათი?",
+      "transliteration": "sad miVitano amAnaTi?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I have an appointment at 2.",
+      "georgian": "მე 2 საათზე მაქვს შეხვედრა.",
+      "transliteration": "me ori saaTze maqvs shexvedra",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Is it getting warmer later today?",
+      "georgian": "დღეს მოგვიანებით ხომ არ მოიმატებს ტემპერატურა?",
+      "transliteration": "dGes mogvianebit khom ar moimatsebs temperatura?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "The air feels a bit dry.",
+      "georgian": "ჰაერი ოდნავ მშრალი ხომ არ არის?",
+      "transliteration": "haeri odnnav mshralI khom ar aris?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Did the morning fog lift?",
+      "georgian": "დილით ნისლი გადაიწია?",
+      "transliteration": "dilit nisli gadaitsia?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Looks like drizzle, not a real rain.",
+      "georgian": "როგორც ჩანს, მსუბუქი წვიმაა, არა ძლიერი.",
+      "transliteration": "rogorc chans, msubuqi tsvimaa, ara dzlieri.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I can hear distant thunder, maybe?",
+      "georgian": "შორიდან ჭექა-ქუხილი გესმის, ხომ არა?",
+      "transliteration": "shoridan tskheqa-qukhili gesmis, khom ara?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "It’s sunny, but the wind bites.",
+      "georgian": "მზე ჩანს, მაგრამ ქარი კბენს.",
+      "transliteration": "mze chans, magram qari kbens.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Any chance of snow up north?",
+      "georgian": "ჩრდილოეთით თოვლის ალბათობა ხომ არ არის?",
+      "transliteration": "chrdiloethit tovlis albaToba khom ar aris?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Is this bus making the airport stop?",
+      "georgian": "ეს ავტობუსი აეროპორტს ჩერდება?",
+      "transliteration": "es avtobus i aeroports cherdeba?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Does the metro have elevators?",
+      "georgian": "აქვს თუ არა მეტროს ლიფტები?",
+      "transliteration": "aqvs tu ara metro s lift ebi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I need a transfer to tram.",
+      "georgian": "გადაჯდომა უნდა ტრამვაიზე, გთხოვთ.",
+      "transliteration": "gadadjom a unda tramvaize, gt h'ovt",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Where do I buy a day ticket?",
+      "georgian": "სად ვიყიდო დღიური ბილეთი?",
+      "transliteration": "sad viyido dgiuri bileti?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Can I pay with contactless card?",
+      "georgian": "შეგიძლია, საკონტაქტო ბარათით გადავიხადო?",
+      "transliteration": "shegizlia, sakontakto barat it gadavikhado?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Is there a bus lane for priority?",
+      "georgian": "ავტობუსის პრიორიტეტული ზოლი გაქვთ?",
+      "transliteration": "avtobus is prioritetuli zoli g akvt?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Does this route serve major sights?",
+      "georgian": "ამ მარშრუტზე ცნობილი ადგილები მიდის?",
+      "transliteration": "am marshrut ze cnobili adgilebi midis?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Let’s lock the plan for next week.",
+      "georgian": "მოდით, დავაზუსტოთ გეგმა მომდევნო კვირისთვის.",
+      "transliteration": "modit, davAZustot GEgma momdevno kvirisTvis",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Give me the top three priorities.",
+      "georgian": "მომეცი სამი ყველაზე მნიშვნელოვანი პრიორიტეტი.",
+      "transliteration": "momEci sami yvelaze mniSvnelovani prIOriteti",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I’ll check parking and share options.",
+      "georgian": "მანქანის პარკინგს შევამოწმებ და ვარიანტებს გაგიზიარებ.",
+      "transliteration": "manqanis parkings shevAMovmeb da VARiantebs gagiziAReb",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Do we have a quiet backup plan?",
+      "georgian": "გვაქვს კი მშვიდი ალტერნატივა, თუ რამე შეიცვალა?",
+      "transliteration": "gvAqvs ki miSHvdi alTernativa, Tu rAme Seicvala",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Let’s plan around your work schedule.",
+      "georgian": "მოდით, დავგეგმოთ თქვენს სამუშაო გრაფიკთან ერთად.",
+      "transliteration": "modit, davgEGmot Tqvens samuSAO grafiktan erTad",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "What’s your preferred pace for today?",
+      "georgian": "როგორი ტემპი გირჩევნიათ დღეს, მშვიდი თუ სწრაფი?",
+      "transliteration": "rogori TEMPi girdiChevT aT dRes, mSvida Tu srapi",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I need a realistic time window.",
+      "georgian": "მჭირდება რეალისტური დროის ფანჯარა.",
+      "transliteration": "mchirdeba reAListuri dRois fANDjara",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I fall for your kindness, daily",
+      "georgian": "შენი სიკეთე ყოველდღე მიმიზიდავს",
+      "transliteration": "Sheni siKETe yoveldRe mIMizidavs",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Your hugs make my world steadier",
+      "georgian": "შენი ჩახუტება ჩემს სამყაროს ამყარებს",
+      "transliteration": "Sheni chaXUTEba chems samyaros amKAREbs",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Let’s protect each other’s hearts",
+      "georgian": "დავიცვათ ერთმანეთის გულები",
+      "transliteration": "davICVAt erTManETis GUlebi",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I want our love to grow slower, safer",
+      "georgian": "მინდა, ჩვენი სიყვარული უფრო ნელა, უფრო უსაფრთხოდ იზრდებოდეს",
+      "transliteration": "minda, chveni SIyvARuLI ufro NELA, ufro usafrTxoD izRdeboDES",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I like who I become with you",
+      "georgian": "მომწონს, როგორი ვხდები შენთან",
+      "transliteration": "momwons, roGORi vkDEbi SHenTan",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Say my name, I’m listening",
+      "georgian": "მითხარი ჩემი სახელი, ვუსმენ",
+      "transliteration": "miTxaRi chemi SAxeli, vUSmen",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Even quiet moments feel full with you",
+      "georgian": "შენთან ერთად სიჩუმეც სავსეა",
+      "transliteration": "ShenTan erTad siCHUmeC sacvseA",
+      "category": "Love",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "May I sit with you a moment?",
+      "georgian": "მინდა, ერთი წუთით თქვენთან დავჯდე.",
+      "transliteration": "minda, erti wut’it tqventan davjde.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "You can tell me anything, honestly.",
+      "georgian": "ნებისმიერის თქმა შეგიძლია, გულწრფელად.",
+      "transliteration": "nebismieris tqma gshegidzlia, gulwrfelad.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I like how you include others.",
+      "georgian": "მომწონს, როგორ აერთიანებ სხვებს.",
+      "transliteration": "momwons, rogori agertianeb shvebs.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "That effort counts. I see you.",
+      "georgian": "ეს ძალისხმევა ფასდება. მე გხედავ.",
+      "transliteration": "es dzalisxmeva faseba. me gxedav.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Want a quiet seat near me?",
+      "georgian": "გინდა მშვიდი ადგილი ჩემთან ახლოს?",
+      "transliteration": "ginda mshvidi adgili chentan axlos?",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "I’m glad you reached out to me.",
+      "georgian": "მიხარია, რომ მომმართეთ.",
+      "transliteration": "mixaria, rom mommart’et.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
+    },
+    {
+      "english": "Your kindness makes the day softer.",
+      "georgian": "შენი სიკეთე დღეს უფრო რბილს ხდის.",
+      "transliteration": "sheni sik’et’e dges ufro rbils khdis.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T11:38:34.162072"
     }
   ],
-  "last_updated": "2026-12-17T11:56:22.958860"
+  "last_updated": "2026-12-18T11:38:34.162072"
 }
