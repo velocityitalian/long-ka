@@ -31719,7 +31719,399 @@
       "transliteration": "shua dges v d g ebi da vich'imebi",
       "category": "Daily Routine",
       "generated_at": "2026-12-18T22:53:07.000299"
+    },
+    {
+      "english": "Where can I get a boarding pass?",
+      "georgian": "სად შემიძლია ავიღო ჩასხდომის ბარათი?",
+      "transliteration": "sad shemidzlia avigo chasxdomis barati?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I change seats at the desk?",
+      "georgian": "შემიძლია ამ ადგილების შეცვლა დახლთან?",
+      "transliteration": "shemidzlia am adgilebis shecvlA daxlTan?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "How do I use the passport self-check?",
+      "georgian": "როგორ გამოვიყენო პასპორტის თვითშემოწმება?",
+      "transliteration": "rogor gamoviyeno pasportis tvit-shemotsmeba?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Is there a charging station nearby?",
+      "georgian": "არის თუ არა დამტენი სადგური ახლოს?",
+      "transliteration": "aris tu ara damteni sadguri alos?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I need help with my baggage tag.",
+      "georgian": "დამეხმარეთ, ბარგის თიკერი არასწორად მიდევს.",
+      "transliteration": "damekhmareT, bargis tikeri arasworad midevs.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Where is the baggage drop for my flight?",
+      "georgian": "სად არის ბარგის ჩაბარების ადგილი ჩემი ფრენისთვის?",
+      "transliteration": "sad aris bargis chabariebis adgili chemi frenis tvis?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I check in if I’m late?",
+      "georgian": "შევძლებ ჩეკ-ინს, თუ გვიან ვიქნები?",
+      "transliteration": "shevzleb chek-in s, tu gvian viqnebi?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I withdraw without my card?",
+      "georgian": "შემიძლია ფულის გამოტანა ბარათის გარეშე?",
+      "transliteration": "Shemidzlia fulis gamotana bartsis gareSe?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "What’s the PIN retry limit?",
+      "georgian": "პინ კოდის რამდენჯერ ცდა შეიძლება?",
+      "transliteration": "Pin kodis ramdenjer tsda sheidzleba?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "My card says payment declined.",
+      "georgian": "ჩემს ბარათზე წერია, გადახდა ვერ შესრულდა.",
+      "transliteration": "Chems bartsaze tsseria, gadakhda ver shesrulda.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "How do I upgrade my account?",
+      "georgian": "როგორ შემიძლია ანგარიშის სტატუსის შეცვლა?",
+      "transliteration": "Rogor shemidzlia angariShis statusis shecvla?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I get cash back at checkout?",
+      "georgian": "შემიძლია ქეშბექი გადახდისას მივიღო?",
+      "transliteration": "Shemidzlia Qeshbeki gadaxdisas mivigo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Do you charge for currency conversion?",
+      "georgian": "ვალუტის გადაცვლაზე საკომისიო ხომ არ არის?",
+      "transliteration": "Valutis gadatsvlaze sakomisio khom ar aris?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Where can I find my IBAN?",
+      "georgian": "სად ვნახო ჩემი IBAN?",
+      "transliteration": "Sad vnakho chemi IBAN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I’ll speak, then improve on the fly",
+      "georgian": "დავიწყებ ლაპარაკს, მერე გავუმჯობესებ გზაში",
+      "transliteration": "davitsk'eb lapa'arks, MERA gavumjor'iveb g'zashi",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Five minutes is enough to restart",
+      "georgian": "ხუთი წუთიც კი საკმარისია დასაწყებად",
+      "transliteration": "khuti T'UUT'IC ki sakmarisia dasaz'qeblad",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I trust slow growth, not instant results",
+      "georgian": "მჯერა ნელა ზრდის, არა მყისიერი შედეგების",
+      "transliteration": "mjera nela zr'dis, ara mk'isieri shedeg'ebis",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Today I learn one useful phrase",
+      "georgian": "დღეს ერთ სასარგებლო ფრაზას ვსწავლობ",
+      "transliteration": "dghes erT sasargeblo FRAZAS vsts'avlob",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I treat practice like self respect",
+      "georgian": "ვარჯიშს საკუთარ პატივისცემად ვაქცევ",
+      "transliteration": "varji'shs sakuTar PATIVISCEMAD vak'cev",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "No one sees it, so I continue",
+      "georgian": "ვერავინ ხედავს, ამიტომაც ვაგრძელებ",
+      "transliteration": "veravin khe'davs, amitomats vagrdz'eleb",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I set a tiny timer, then begin",
+      "georgian": "ვაყენებ პატარა ტაიმერს, მერე ვიწყებ",
+      "transliteration": "vaq'eneb pata'ra TAIM'ers, MERA vists'eb",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "You always have my back, quietly.",
+      "georgian": "შენ ყოველთვის გვერდში დგახარ, წყნარად.",
+      "transliteration": "Shen yoveltvis gverdshi dgekhari, tskhnarad.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I feel seen with you, always.",
+      "georgian": "შენთან თავს მუდამ დანახულად ვგრძნობ.",
+      "transliteration": "Shen-tan tavs mudam dAnakHulad vgRvZob.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "When life shifts, you steady me.",
+      "georgian": "როცა ცხოვრება იცვლება, შენ ამყარებ.",
+      "transliteration": "Rotsa tsxovreba icvleba, shen amkareb.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I’m grateful you don’t disappear.",
+      "georgian": "მადლობელი ვარ, რომ არ გვქრება.",
+      "transliteration": "Madliobeli var, rom ar gvkHreba.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Text me anytime, I’ll respond.",
+      "georgian": "მომწერე ნებისმიერ დროს, გიპასუხებ.",
+      "transliteration": "Momwer nebismier dros, gipasuxeb.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Your kindness shows up in details.",
+      "georgian": "შენი სიკეთე დეტალებში ჩანს.",
+      "transliteration": "Sheni sikeTe detAlebshi tsans.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "We grow together, not apart.",
+      "georgian": "ერთად ვიზრდებით, ერთმანეთისგან კი არა.",
+      "transliteration": "Ertad vizardebit, erTMnertisgan ki ara.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I will say it, anyway, calmly.",
+      "georgian": "მე ამას ვიტყვი, მაინც, მშვიდად.",
+      "transliteration": "me amas vitqvi, MAInc, mshvidad.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I choose action over waiting.",
+      "georgian": "მოქმედებას ვირჩევ, ლოდინზე.",
+      "transliteration": "moqmedebas virchev, lodinze.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Let me try, despite the doubt.",
+      "georgian": "ვცადო მაინც, ეჭვიც რომ იყოს.",
+      "transliteration": "vcado MAInc, eQvic rom iyos.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I can feel scared, still proceed.",
+      "georgian": "მეშინია, მაგრამ მაინც ვაგრძელებ.",
+      "transliteration": "meshnia, magram MAinc vagrZeleb.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I tell the truth, no matter what.",
+      "georgian": "სიმართლეს ვამბობ, რაც არ უნდა იყოს.",
+      "transliteration": "simartles vambob, rac ar unda iyos.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I will protect my peace today.",
+      "georgian": "დღეს ჩემს სიმშვიდეს დავიცავ.",
+      "transliteration": "dges chems simshvideS davicav.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I keep going, one appointment at a time.",
+      "georgian": "მივდივარ წინ, ერთ შეხვედრას ერთ ნაბიჯად.",
+      "transliteration": "mivdivar pIN, ert shexvedras ert nabijdad.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I decide, then I follow through.",
+      "georgian": "მე ვწყვეტ, მერე ვასრულებ კიდეც.",
+      "transliteration": "me vqwvet, MERA vasruleb kidec.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I can start speaking, even nervous.",
+      "georgian": "შემიძლია დავიწყო ლაპარაკი, თუნდაც ნერვიულობდე.",
+      "transliteration": "shemidzlia davitsq'o lapa'aki, TUndac nerviulobde.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I don’t need to prove anything.",
+      "georgian": "არაფრის დამტკიცება არ მჭირდება.",
+      "transliteration": "araphers damtkiceba ar mchirdeba.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I ask directly, with a calm tone.",
+      "georgian": "პირდაპირ ვკითხავ, მშვიდი ტონით.",
+      "transliteration": "pirdapir vkitxav, mshvidi t'onit.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I’m allowed to want what I want.",
+      "georgian": "უფლება მაქვს, მინდოდეს ის, რაც მინდა.",
+      "transliteration": "upleba maqvs, mindodes is, rac minda.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I handle silence, it’s okay.",
+      "georgian": "სიჩუმესაც ვუძლებ, ეს ნორმალურია.",
+      "transliteration": "siqumesac vuzleb, es norm'ali'a.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "My confidence grows with small steps.",
+      "georgian": "ჩემი თავდაჯერებულობა პატარა ნაბიჯებით იზრდება.",
+      "transliteration": "chemi tavdagejerebuloba patara nabijebit izrdeba.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "What’s your signature pastry today?",
+      "georgian": "რომელია თქვენი ხელმოწერილი საკონდიტრო დღეს?",
+      "transliteration": "romelia tkveni khelmots'erili sakonditro dRes?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I see the fresh pastries now?",
+      "georgian": "შემიძლია ახლავე დავინახო ახალი საკონდიტრო?",
+      "transliteration": "shemidzlia akhalave davinakho axali sakonditro?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Do you have almond croissants?",
+      "georgian": "ალმონის კრუასანები გაქვთ?",
+      "transliteration": "almoinis kRuasanebi gaqvt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Is the cheesecake slice big?",
+      "georgian": "ეს ჩიზქეიქის ნაჭერი დიდი არის?",
+      "transliteration": "es chizq’eikis nacheri didi aris?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I’d like something chocolate, please.",
+      "georgian": "შოკოლადიანი რამე მინდა, გთხოვთ.",
+      "transliteration": "shokoladiani rame minda, gt’xovt’.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Do you offer coffee flights or samples?",
+      "georgian": "ყავის პატარა დაგემოვნებები გაქვთ?",
+      "transliteration": "q’avis patara dagevmovnebi gaqvt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Can I get a double espresso?",
+      "georgian": "ორმაგი ესპრესო ხომ არ შეგიძლიათ?",
+      "transliteration": "ormagi iespResso khom ar sheidzleba?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Thanks for catching what I missed.",
+      "georgian": "მადლობა, რომ შემამჩნიეთ ის, რაც გამომრჩა.",
+      "transliteration": "madloba, rom semamch'ni-et is, rac gamomch'arda",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I appreciate your warm follow-through.",
+      "georgian": "მადლობელი ვარ შენი თბილი გაგრძელებისთვის.",
+      "transliteration": "madlobili var sheni tbili gagrdze-lebisatvis",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Your help made things so much easier.",
+      "georgian": "შენი დახმარებით ყველაფერი ბევრად გამარტივდა.",
+      "transliteration": "sheni daxmarebit yvelaferi bevrad gamartivda",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I’m grateful for your honest encouragement.",
+      "georgian": "მადლობა გულწრფელი წახალისებისთვის.",
+      "transliteration": "madloba gults'rp'eli ts'akh-alisatvis",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Thank you for the thoughtful advice.",
+      "georgian": "მადლობა გააზრებული რჩევისთვის.",
+      "transliteration": "madloba gaazre-buli rchevisatvis",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "I really needed your steady support.",
+      "georgian": "მართლა მჭირდებოდა შენი მუდმივი მხარდაჭერა.",
+      "transliteration": "mart'la mch'ird-e-boda sheni mudmivi mxardach'era",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
+    },
+    {
+      "english": "Thanks for listening without rushing me.",
+      "georgian": "მადლობა, რომ მომისმინე, არ დამიჩქარეთ.",
+      "transliteration": "madloba, rom momismine, ar damich'qaret",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T11:00:47.810889"
     }
   ],
-  "last_updated": "2026-12-18T22:53:07.000299"
+  "last_updated": "2026-12-19T11:00:47.810889"
 }
