@@ -35639,7 +35639,399 @@
       "transliteration": "nela vimoZrav, rom martali viyo.",
       "category": "Balance",
       "generated_at": "2026-12-28T14:51:38.212827"
+    },
+    {
+      "english": "I keep going, even when it hurts.",
+      "georgian": "მე ვაგრძელებ, მაშინაც კი როცა მტკივა.",
+      "transliteration": "me v'agrdz'eleb, mainc ki rodesac mtq'iva.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I do it daily, not dramatically.",
+      "georgian": "ყოველდღე ვაკეთებ, არა ხმაურით.",
+      "transliteration": "qoveldghe vaketeb, ara khmaurit.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I don’t drop it after one setback.",
+      "georgian": "ერთ წარუმატებლობაზე არ ვანებებ თავს.",
+      "transliteration": "ert tsarumat'eblobaze ar v'anebeb tavs.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I’ll stay steady through the slow parts.",
+      "georgian": "ნელ ნაწილებშიც სტაბილურად ვრჩები.",
+      "transliteration": "nel nats'ilebshic st'abilurad vts'rhebi.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I make progress, then protect it.",
+      "georgian": "რომ ვხედავ წინსვლას, ვუფრთხილდები მას.",
+      "transliteration": "rom vkhedav pinsvl'as, vuphrts'qildz'ebi mas.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I choose effort over excuses today.",
+      "georgian": "დღეს ძალისხმევას ვირჩევ, საბაბებს არა.",
+      "transliteration": "dges zalisxmevas virecheb, sabebs ara.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "When I stall, I restart gently.",
+      "georgian": "როცა ვჩერდები, ნაზად თავიდან ვიწყებ.",
+      "transliteration": "roca vch'erdebi, nazad tadavidan vits'q'eb.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Relax your jaw, unclench your teeth.",
+      "georgian": "მოადუნე ქვედა ყბა, კბილები არ დააჭირო.",
+      "transliteration": "moaDUNE kvEDa yba, Kbilebi ar daaCiro",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Feel your breath fill your chest.",
+      "georgian": "იგრძენი, როგორ ავსებს სუნთქვა გულმკერდს.",
+      "transliteration": "igZNI, roGOR avsebs sunTQva gulMkerDss",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Soften your belly with each exhale.",
+      "georgian": "ყოველი ამოსუნთქვისას მუცელს მოადუნე.",
+      "transliteration": "yovELi aMOSunTQvisas MUcels moaDUNE",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Notice your shoulders, now—just observing.",
+      "georgian": "შენი მხრები ნახე, უბრალოდ დაკვირვებით.",
+      "transliteration": "sheni mkhREbi naxe, jsT a dakvirvebiT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Let your hands rest, no fidgeting.",
+      "georgian": "ხელები დაასვენე, არ ითაკილავო.",
+      "transliteration": "heL Ebi daasVENE, ar itakiLavo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Hear your body, not the thoughts.",
+      "georgian": "მოუსმინე სხეულს, არა ფიქრებს.",
+      "transliteration": "moUSMINE sxeULs, aRA pikrebs",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Feel the air on your lips.",
+      "georgian": "იგრძენი ჰაერი ტუჩებზე.",
+      "transliteration": "igZNI haEri tuChebze",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I grow by saying, not yet.",
+      "georgian": "ვიზრდები იმით, რომ ვამბობ, ჯერ არა.",
+      "transliteration": "vizRdebi imit, rom vambob, JER ara.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I pick one goal and protect it.",
+      "georgian": "ერთ მიზანს ვირჩევ, და ვუფრთხილდები მას.",
+      "transliteration": "erT mizans viRchev, da vufrTkhilDebi mas.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I make room for healthier limits.",
+      "georgian": "ჯანსაღ საზღვრებს ვუარსებებ ცხოვრებაში.",
+      "transliteration": "jansag sazRvrebs vuarsebeb cxovrebaSi.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I ask for help without shame.",
+      "georgian": "დახმარებას ვთხოვ უაშვილობის გარეშე.",
+      "transliteration": "daxmarebas vtqhov uaShvilobis gareSe.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I learn from feedback, then adjust.",
+      "georgian": "უკუკავშირს ვსწავლობ, მერე ვასწორებ.",
+      "transliteration": "uKukavSirs vslavlob, mere vasworeb.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I keep going when motivation dips.",
+      "georgian": "მოტივაცია როცა იკლებს, მაინც მივდივარ.",
+      "transliteration": "motivaCia rodesac iklebs, mainc mivdivar.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I practice choosing the next step.",
+      "georgian": "ვარჯიშობ, შემდეგ ნაბიჯს როგორ ავირჩიო.",
+      "transliteration": "varjiSob, Semdeg nabij-s rogor avirCio.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I made it through, now I’m stronger.",
+      "georgian": "გამოვედი და ახლა უფრო ძლიერი ვარ.",
+      "transliteration": "gamovedi da axla ufro STRONGI var",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I did the next right thing.",
+      "georgian": "მე გავაკეთე შემდეგი სწორი ნაბიჯი.",
+      "transliteration": "me gavakeTe SHEmdeg sWori nabiji",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Courage showed up, and I acted.",
+      "georgian": "სიმამაცე მოვიდა, და მე ვიმოქმედე.",
+      "transliteration": "siMAMAce MOVida, da me viMOQede",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I chose the brave conversation today.",
+      "georgian": "დღეს მამაცური საუბარი ავირჩიე.",
+      "transliteration": "dghes mamacuri SAUBari avirCHIE",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I kept going when it got hard.",
+      "georgian": "როცა გამიჭირდა, მაინც გავაგრძელე.",
+      "transliteration": "roca gamiCHIRda, mainc gaavaGZele",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I turned stress into focused work.",
+      "georgian": "სტრესი მუშაობაში გადავაქციე, მშვიდად და ზუსტად.",
+      "transliteration": "STRESI muSHaobaSi gadavaKCIe, mSHviDAD da ZUSHTad",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I invested, not just hoped.",
+      "georgian": "ვინახავდი კი არა, ვმუშაობდი და ვდებ ინვესტიციას.",
+      "transliteration": "vInakhavdi ki ara, vmuSHaobdi da vdeB inVesTICias",
+      "category": "Success",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Can I see the receipt right now?",
+      "georgian": "შეგიძლიათ ქვითარი ახლავე მომცეთ?",
+      "transliteration": "shegidzliat kvitari ahalave mogcet?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Are you running any clearance today?",
+      "georgian": "დღეს ხომ არ გაქვთ კლირენსი?",
+      "transliteration": "dges khom ar gagvt klirensi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Is this price for one or many?",
+      "georgian": "ეს ფასი ერთეულზეა თუ მრავალზე?",
+      "transliteration": "es pasi ert-eulebzeaa tu mravalze?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Does the price include delivery?",
+      "georgian": "ფასი მიწოდებასაც მოიცავს?",
+      "transliteration": "pasi miwodebas atac moitsavs?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "How long does shipping take to me?",
+      "georgian": "ჩემამდე მიტანა რამდენ ხანში ხდება?",
+      "transliteration": "chemamde mitana ramden khanshi khdeba?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Is there a handling fee today?",
+      "georgian": "დღეს მომსახურების საკომისიო ხომ არ არის?",
+      "transliteration": "dges momsakhurebis sakomisio khom ar aris?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "What’s the price for two items?",
+      "georgian": "ორი ნივთის ფასი რამდენია?",
+      "transliteration": "ori nivthis pasi ramdenia?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Where do I swipe my ticket?",
+      "georgian": "სად ვამოწმებ ჩემს ბილეთს?",
+      "transliteration": "sad VAMOCHMEB chems bilets?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Is this bus going to the airport?",
+      "georgian": "ეს ავტობუსი მიდის აეროპორტამდე?",
+      "transliteration": "es avtobusI MIDIS aEroportamde?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Please stop here for me.",
+      "georgian": "გთხოვთ, აქ დამიჩერეთ.",
+      "transliteration": "gtxovt, aq damicheret",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Can I sit near the door?",
+      "georgian": "შემიძლია, კართან დავჯდე?",
+      "transliteration": "sheMidzlia, kartan davjde?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Is there space for a stroller?",
+      "georgian": "არის ადგილი ეტლისთვის?",
+      "transliteration": "aris adgili etlistvis?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Which stop is for the hospital?",
+      "georgian": "რომელი გაჩერებაა საავადმყოფოსთან?",
+      "transliteration": "romeli gaCHEREbaa saavadmopxosTan?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "What time does this start running?",
+      "georgian": "რამდენ საათზე იწყებს მუშაობას ეს ხაზი?",
+      "transliteration": "ramden saatisze ikvebs muShaobas es xazi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Do you have a trainer today?",
+      "georgian": "დღეს ტრენერი გყავთ?",
+      "transliteration": "Dghes trenera gqavt?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I need a workout plan for workdays.",
+      "georgian": "სასწავლო გრაფიკი მჭირდება სამუშაო დღეებისთვის.",
+      "transliteration": "saswavlo graPiki mchirdeba samuSao dReebistvis.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Can you show me treadmill incline?",
+      "georgian": "მასწავლით სარბენ ბილიკზე დახრილობა?",
+      "transliteration": "maswavlit sarben bilikze daxriloba?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "How often should I take rest days?",
+      "georgian": "რამდენ დღეში ერთხელ უნდა დავისვენო?",
+      "transliteration": "ramden dGeshI ertxel unda davisinO?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "What shoes fit for squats here?",
+      "georgian": "ჩემთვის რომელი ფეხსაცმელია საუკეთესო ჩაჯდომებისთვის?",
+      "transliteration": "chemistvis romeli pechtsaCMLia sauketeso Cajdomebistvis?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I want to learn kettlebell basics.",
+      "georgian": "კეტლბელის საფუძვლები მინდა ვისწავლო.",
+      "transliteration": "ketlebeli s safZvl ebi minda viswavlo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Can we practice form for deadlifts?",
+      "georgian": "დედლიფტზე ფორმას ერთად ვივარჯიშოთ?",
+      "transliteration": "dedlif tze porma s ertad vivarjiSot?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I left the kettle on, sorry",
+      "georgian": "კეტლი დაგრჩათ ჩართული, ბოდიში",
+      "transliteration": "KETli dagrchatART chArtuli, bODishi",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Can you feed the cat now?",
+      "georgian": "ახლა ხომ გამოკვებ გ კატას?",
+      "transliteration": "akhla KHOM gamoKVEb G kat as?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Let me set the table, please",
+      "georgian": "ნება მომეცი, მაგიდა გავაწყო, გთხოვ",
+      "transliteration": "nebA momEci, MAGida gavAWyo, GTxov",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Where do we keep the towels?",
+      "georgian": "სად ინახავთ პირსახოცებს?",
+      "transliteration": "sad inakhAVT pirsakhOcebs?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "I need to fix the loose door hinge",
+      "georgian": "კარების საკიდი ამოვარდა, შეკეთება მჭირდება",
+      "transliteration": "kaRebis saKIdi amoVRda, sheKEteba mchirdeba",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Your mom called, want me to answer?",
+      "georgian": "დედაშენმა დაგირეკა, გინდა პასუხი გავცე?",
+      "transliteration": "deDASHenma dagiREka, ginda pasUXi gavce?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
+    },
+    {
+      "english": "Please come help me fold laundry",
+      "georgian": "მოდი, დამეხმარე სამრეცხაოს დაკეცვაში",
+      "transliteration": "MOdi, daMEkhmare samarRekho s dakECvashi",
+      "category": "Family & Home",
+      "generated_at": "2026-12-29T13:59:23.337401"
     }
   ],
-  "last_updated": "2026-12-28T14:51:38.212827"
+  "last_updated": "2026-12-29T13:59:23.337401"
 }

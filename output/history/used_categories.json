@@ -1539,7 +1539,39 @@
     {
       "category": "Balance",
       "date": "2026-12-28"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-29"
     }
   ],
-  "last_updated": "2026-12-28T14:51:38.237385"
+  "last_updated": "2026-12-29T13:59:23.363674"
 }
