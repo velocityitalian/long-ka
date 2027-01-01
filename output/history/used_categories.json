@@ -1635,7 +1635,39 @@
     {
       "category": "Banking & Money",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Confidence",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T13:30:00.560711"
+  "last_updated": "2027-01-01T13:57:59.122780"
 }

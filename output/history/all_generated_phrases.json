@@ -36815,7 +36815,399 @@
       "transliteration": "sagadasaxado periodze mkirdeba amonaTeri.",
       "category": "Banking & Money",
       "generated_at": "2026-12-31T13:30:00.533000"
+    },
+    {
+      "english": "Pause, then choose what matters.",
+      "georgian": "შეჩერდი, მერე აირჩიე რაც მნიშვნელოვანია.",
+      "transliteration": "shech'ERdi, meRE aits'ERie rac mniSHvnelovania",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Let lessons arrive, not just moments.",
+      "georgian": "ნება მიეცი გაკვეთილს მოსვლას, მხოლოდ მომენტებს კი არა.",
+      "transliteration": "neba mieci gakvetils mosvlas, mxolod moment'bs ki ara",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Be slow to speak, wise to listen.",
+      "georgian": "ნელა ილაპარაკე, ჭკვიანურად კი მოუსმინე.",
+      "transliteration": "nela ilap'arak'e, chk'vianurad ki mots'mine",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "When unsure, gather signals, not stories.",
+      "georgian": "როცა გაურკვეველია, შეაგროვე ნიშნები, არა ისტორიები.",
+      "transliteration": "roc'a gauRK'vevelia, sheagrove niSHnebi, ara ist'oriebi",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Ask once, then observe the truth.",
+      "georgian": "ერთხელ ჰკითხე, მერე დააკვირდი, რა არის სიმართლე.",
+      "transliteration": "ert'khel haq'khiT'e, meRE daakuIRdi, ra aris simarT'le",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Choose calm over winning every time.",
+      "georgian": "ყოველ ჯერზე გამარჯვებაზე სიმშვიდე აირჩიე.",
+      "transliteration": "qovelj jerze gamarjvebaze simSHvide aits'Erie",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Protect your attention, it defines you.",
+      "georgian": "დაიცავი შენი ყურადღება, ის გქმნის.",
+      "transliteration": "daic'avi sheni aT'q'UDzeneba, is gkmnis",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "We choose each other, again and again.",
+      "georgian": "ჩვენ ერთმანეთს ისევ და ისევ ვარჩევთ.",
+      "transliteration": "chven erTmaneTs iseve da ise vavchvevt",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Your friendship makes me braver.",
+      "georgian": "შენი მეგობრობა გამბედავს.",
+      "transliteration": "shenI megobrOBA gambeDavs",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I trust you with my real life.",
+      "georgian": "შენ გენდობი ჩემს ნამდვილ ცხოვრებას.",
+      "transliteration": "shen gENDobi chems namdvil tsxovrebas",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "We laugh, then we talk it through.",
+      "georgian": "ვიცინით, მერე ყველაფერს ერთად ვალაგებთ.",
+      "transliteration": "vicINIT, mere yvelafers erTad valagebT",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Even on busy days, I feel you.",
+      "georgian": "ყველა დაკავებულ დღეშიც კი, შენ მიგრძვნია.",
+      "transliteration": "yvela dakaVebul dReshic ki, shen migRZvia",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "You call me out, kindly.",
+      "georgian": "მხნედ მეწინააღმდეგები, მაგრამ თბილად.",
+      "transliteration": "mxnED meewinaaRdegebi, magram TbILad",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I love how you check in.",
+      "georgian": "მიყვარს, რომ შემომამოწმებ.",
+      "transliteration": "miyvars, rom shemovaMocmeB",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I can’t, it’s too much right now",
+      "georgian": "ვერ ვარ, ძალიან გადამეტებულია ახლა",
+      "transliteration": "ver var, DZALIAN gadaametebulia AKLA",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "For real, that’s not normal",
+      "georgian": "მართლა, ეს ჩვეულებრივი არაა",
+      "transliteration": "martla, es CHVEULEBRIVI araa",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Hold that thought, I need a sec",
+      "georgian": "ერთი წუთით, დავიცადო, ერთი წამი მჭირდება",
+      "transliteration": "erti WUTIT, davitsado, erTi wami mchirdeba",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "You deadass? Say it again",
+      "georgian": "მართლა ამბობ? კიდევ ერთხელ მითხარი",
+      "transliteration": "martla amob? kidev erTxel miTxari",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Don’t play dumb, I see you",
+      "georgian": "ნუ იქცევი სულელივით, მე ვხედავ",
+      "transliteration": "nu ikcevI sulelivit, me vxedav",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "That was a clutch save, wow",
+      "georgian": "ეს იყო გადამრჩენი, რა მაგარია",
+      "transliteration": "es iyo gadamrcxeni, ra MAGARIA",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I’m not impressed, honestly",
+      "georgian": "არ მომწონს, მართლა",
+      "transliteration": "ar momwons, martla",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "What’s your most popular coffee roast?",
+      "georgian": "რომელი ყავის სახეობა ყველაზე პოპულარულია?",
+      "transliteration": "Romeli qavis saxeoba yvelaze popuLARuli a?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Is your pastry fresh from the oven?",
+      "georgian": "საკონდიტრო ახლად გამომცხვარი არის?",
+      "transliteration": "Sakonditro axlad gamomcxvari aris?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Can I get a small sample cake?",
+      "georgian": "მცირე ნაჭერი ნამცხვარი მომეცით, გთხოვთ?",
+      "transliteration": "McirE nAçeri nacxvari mogvecit, gtxovt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Do you have gluten-free banana cake?",
+      "georgian": "გლუტენის გარეშე ბანანის ნამცხვარი გაქვთ?",
+      "transliteration": "Glutenis gareshe bananis nacxvari gakvt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "What’s the price per slice today?",
+      "georgian": "დღეს თითო ნაჭრის ფასი რამდენია?",
+      "transliteration": "Dghes titlo naçris fasi ramdenia?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Can I order ahead for pickup?",
+      "georgian": "შეგიძლია წინასწარ შევუკვეთო, რომ ავიღო?",
+      "transliteration": "Shegidzlia tsinASwar sheukveto, rom avigo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Do you have sugar-free dessert options?",
+      "georgian": "შაქრის გარეშე დესერტები გაქვთ?",
+      "transliteration": "Shqris gareshe desertEbi gakvt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I trust my tongue, bit by bit.",
+      "georgian": "ვენდობი ჩემს ენას, ნელ-ნელა.",
+      "transliteration": "vendobi chems enas, nel-NEla",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Let’s make mistakes, then learn quickly.",
+      "georgian": "შევუშვათ შეცდომები, მერე სწრაფად ვისწავლოთ.",
+      "transliteration": "shevushvat shecdomi, merE swrafad viswavlot",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Today I speak, even with butterflies.",
+      "georgian": "დღეს ვლაპარაკობ, მაშინაც კი, როცა პეპლები მყავს მუცელში.",
+      "transliteration": "dghes vlaparakob, maSinac ki, roca pePlebi mqavs mutsEbelshi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Small courage, long sentences ahead.",
+      "georgian": "მცირე გამბედაობა, გრძელი წინადადებები.",
+      "transliteration": "mcire gambedadoba, grdzeli cinadadebebi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I keep going, one word at a time.",
+      "georgian": "ვაგრძელებ, ერთი სიტყვით ერთ ჯერზე.",
+      "transliteration": "vagrdzEleb, erti sitYvit ert Jereze",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Clarity comes after I start.",
+      "georgian": "გარკვევა მაშინ მოდის, როცა უკვე დავიწყებ.",
+      "transliteration": "gaRKveva maSin modis, rodesac ukaVe davitsYeb",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I borrow calm from the pause.",
+      "georgian": "შესვენებიდან სიმშვიდეს ვიღებ.",
+      "transliteration": "sheSvenebidan simShvides viGeb",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Can I steal a hug right now?",
+      "georgian": "შეგიძლია, ჩამიკრა ერთი ჩახუტება ახლა?",
+      "transliteration": "Shegidzlia, chamikra erthi chakhuteba aKhla?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Say yes, and let's make plans.",
+      "georgian": "მითხარი კი და გეგმები დავიწყოთ.",
+      "transliteration": "MItkhari ki da gegmebi davitsqot",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "We should pick a movie together.",
+      "georgian": "ერთად რომელი ფილმი ავარჩიოთ?",
+      "transliteration": "Ertad romeli pilmi avarchiot?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Your smile turns my day around.",
+      "georgian": "შენი ღიმილი ჩემს დღეს აბრუნებს.",
+      "transliteration": "Sheni ghimili chems dRes abrunebs",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I like your attention, it feels rare.",
+      "georgian": "შენი ყურადღება ძალიან მენატრება, იშვიათია.",
+      "transliteration": "Sheni aghdgeneba Zalian menatreba, ishiatia",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Let’s meet somewhere with good views.",
+      "georgian": "მოდი, სადმე კარგი ხედით შევხვდეთ.",
+      "transliteration": "Modi, sadme kargi kheDIt shevkhvdet",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Come closer, I want to talk softly.",
+      "georgian": "მოდი ახლოს, მინდა მშვიდად გელაპარაკო.",
+      "transliteration": "Modi ahalos, minda mshvidad gelaparako",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Do it scared, then learn.",
+      "georgian": "გააკეთე შიშითაც კი, მერე ისწავლე.",
+      "transliteration": "GaakeTe shishit́ac ki, merE isCile.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Set one clear intention before work.",
+      "georgian": "დაწყებამდე ერთი მკაფიო განზრახვა დააყენე.",
+      "transliteration": "Daits'qebamde ert'i mkaf'Io ganzraxyva daayene.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Ask, what would I do if brave?",
+      "georgian": "ჰკითხე თავს, რას ვიზამდი, თუ მამაცი ვიქნებოდი.",
+      "transliteration": "H'K'itxE tavs, ras vizamd'i, tu mAMts'i vik'nebodi.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Practice patience during one boring moment.",
+      "georgian": "ერთ მოსაწყენ მომენტში ივარჯიშე მოთმინებაში.",
+      "transliteration": "ert mosaq'jen moment'shi ivargishE mot'minEBAshi.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Say yes to water, not stress.",
+      "georgian": "წყალს უთხარი კი, სტრესს კი არა.",
+      "transliteration": "ts'qals utxari ki, stres's ki ara.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Make your desk a decision-free zone.",
+      "georgian": "სამუშაო მაგიდა გადაწყვეტილებებისგან გათავისუფლე.",
+      "transliteration": "Samushao mag'ida gadawyvetilebebisgan gatavisuple.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Replace blame with curiosity today.",
+      "georgian": "დღეს დადანაშაულის ნაცვლად დაინტერესდი.",
+      "transliteration": "dghes daidanash'ul'sis nacvlad dainTeRes'di.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I choose what matters, not fear.",
+      "georgian": "მე ვირჩევ, რაც მნიშვნელოვანია, და არა შიში.",
+      "transliteration": "me vitskheb, rac mniSvnelovania, da ara shishi.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I can breathe and begin again.",
+      "georgian": "შემიძლია დავისუნთქო და თავიდან დავიწყო.",
+      "transliteration": "shemidzlia davisunkho da tavdan davitsyo.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Today, I trust my pace.",
+      "georgian": "დღეს, ჩემს ტემპს ვენდობი.",
+      "transliteration": "dghes, chems temp s vendobi.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I make room for my joy.",
+      "georgian": "ჩემს სიხარულს ვუთმობ ადგილს.",
+      "transliteration": "chems sikhs vutmob adgils.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "My feelings are real, and useful.",
+      "georgian": "ჩემი გრძნობები რეალურია და სასარგებლოც.",
+      "transliteration": "chemi grZnobebi realuria da sasargeblo.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I can ask twice, calmly.",
+      "georgian": "შეგიძლია, ორჯერაც მკაფიოდ ვთხოვო.",
+      "transliteration": "shegidzlia, orjerats mkafio d vtshoVo.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "I don’t apologize for being direct.",
+      "georgian": "არ ვიხდი ბოდიშს სიმართლის გულახდილად თქმისთვის.",
+      "transliteration": "ar vikhdi bodishs simartlis gulasxmadlad tqmisTvis.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T13:57:59.090357"
     }
   ],
-  "last_updated": "2026-12-31T13:30:00.533000"
+  "last_updated": "2027-01-01T13:57:59.090357"
 }
