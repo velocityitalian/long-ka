@@ -37207,7 +37207,399 @@
       "transliteration": "ar vikhdi bodishs simartlis gulasxmadlad tqmisTvis.",
       "category": "Confidence",
       "generated_at": "2027-01-01T13:57:59.090357"
+    },
+    {
+      "english": "Hope makes my next choice easier",
+      "georgian": "იმედი მეხმარება შემდეგ არჩევანში",
+      "transliteration": "IMEDI mekhmareba shemdgom archevanSi",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I carry hope, not pressure",
+      "georgian": "იმედი მიმაქვს, არა ზეწოლა",
+      "transliteration": "IMEDI mimiaqvs, ara zewola",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Hope says, start small, start now",
+      "georgian": "იმედი მეუბნება, პატარა ნაბიჯით დაიწყო, ახლავე",
+      "transliteration": "IMEDI meubneba, patara nabijiT daitsye, axlave",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I can breathe because hope stays",
+      "georgian": "იმედია მრჩება და სუნთქვა მაძლევს ძალას",
+      "transliteration": "IMEDIA mrcheba da sunTqva maZlevs dzalas",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Hope turns uncertainty into direction",
+      "georgian": "იმედი გაურკვევლობას მიმართულებად აქცევს",
+      "transliteration": "IMEDI gaucxvrevlobas mimarTulebad akcevS",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Hope feels like a quiet yes",
+      "georgian": "იმედი წყნარი დიახივით არის",
+      "transliteration": "IMEDI Tknari diaxivTaris",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I let hope speak before I judge",
+      "georgian": "იმედს ვაძლევ უფლებას, სანამ თავს ვიმსჯელებ",
+      "transliteration": "IMEDS vadzlev uflebas, sanam tavs vimsjeleb",
+      "category": "Hope",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I respect it, let s decide fast.",
+      "georgian": "მესმის, პატივს ვცემ, მოდი სწრაფად გადავწყვიტოთ.",
+      "transliteration": "mesmis, p'at'ivs vcem, modi srts'ap'ad gadavts'q'et'ot",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I agree, but I need it clearer.",
+      "georgian": "ვეთანხმები, მაგრამ უფრო ნათლად მინდა.",
+      "transliteration": "vetanxmebi, magram ufro nat'lad minda",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "We can meet halfway, no problem.",
+      "georgian": "შეგვიძლია შუაში შევხვდეთ, პრობლემა არ არის.",
+      "transliteration": "shegvidzlia shuaqh shevkhvet, problema ar aris",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I hear you, yet I still doubt.",
+      "georgian": "გისმენ, მაგრამ მაინც მეპარება ეჭვი.",
+      "transliteration": "gismeni, magram mainc mepar'eba ech'vi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I disagree, that misses the main point.",
+      "georgian": "ვერ დაგეთანხმები, ეს მთავარ აზრს აცდება.",
+      "transliteration": "ver daget'anxmebi, es mt'avar azrs ats'deba",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Let s keep moving, but note this.",
+      "georgian": "მოვდივართ წინ, მაგრამ ეს გაითვალისწინეთ.",
+      "transliteration": "movdivart tsin, magram es gaithvalistsinet",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I m good with it, as stated.",
+      "georgian": "ამ ფორმით კარგი ვარ.",
+      "transliteration": "am p'ormit k'argi var",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I let the first idea be ugly.",
+      "georgian": "პირველ იდეას ნება მივეცი, უბრალოდ უხეში იყოს.",
+      "transliteration": "pirVel ideas neba mivetsie, marto uxeshi iyos",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I start from a sound, not a story.",
+      "georgian": "ისტორიას კი არა, ბგერიდან ვიწყებ.",
+      "transliteration": "istórias ki ara, begeridan vitsyeb",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I turn interruptions into new sparks.",
+      "georgian": "შეწყვეტებს ახალ ნაპერწკლად ვაქცევ.",
+      "transliteration": "shecydzebebs akhal naPERsklad vakcev",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I ask, what would I try next?",
+      "georgian": "ვფიქრობ, ახლა რა შეიძლება ვცადო შემდეგ.",
+      "transliteration": "vikvirKob, aka ra sheidzleba vtsado shemdeg",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I write a tiny scene, right now.",
+      "georgian": "მაშინვე ვწერ პატარა სცენას.",
+      "transliteration": "mashindve vtsier patara sCENas",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I give my thoughts a bold title.",
+      "georgian": "ჩემს აზრებს თამამ სათაურს ვუწერ.",
+      "transliteration": "chems azrebs taMAM satAurs vutsier",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I make one choice, then exaggerate it.",
+      "georgian": "ერთ არჩევანს ვაკეთებ, მერე ვაგდებ გადაჭარბებით.",
+      "transliteration": "ert arCeVans vakeTeb, mere vagdeB gadACHarebIt",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Can I give you a hand?",
+      "georgian": "გნებავთ დახმარება?",
+      "transliteration": "gnebavt daxmareba?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I love how you talk, so clearly.",
+      "georgian": "მომწონს, როგორ ლაპარაკობთ, ძალიან ნათლად.",
+      "transliteration": "momwons, rogor laparakobT, dzalian natlad.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "What do you do for work?",
+      "georgian": "რას აკეთებთ სამსახურში?",
+      "transliteration": "ras akeTebT samsaxurSi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Do you have any weekend plans?",
+      "georgian": "შაბათ-კვირას რა გეგმები გაქვთ?",
+      "transliteration": "Shabat-kviras ra gegmebi gaqvT?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "You seem really friendly, honestly.",
+      "georgian": "მართლა ძალიან კეთილი ჩანხართ.",
+      "transliteration": "martla dzalian keTili chanxart.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I’m heading there too, mind if we walk?",
+      "georgian": "იქითაც მივდივარ, შემომიერთდებით?",
+      "transliteration": "iqitac mivdivar, shemogiertdebit?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "What’s your favorite place nearby?",
+      "georgian": "მახლობლად სად გიყვართ ყველაზე მეტად?",
+      "transliteration": "maxloblad sad giyvarto yvelaze metad?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I don’t shrink when it’s hard.",
+      "georgian": "მე არ ვვარდები მაშინ, როცა რთულია.",
+      "transliteration": "me ar vvardebi maSin, roca rtulia",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I can start again, right now.",
+      "georgian": "ახლავე შემიძლია თავიდან დავიწყო.",
+      "transliteration": "axlaVe shemidzlia tavidan davitsYo",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "My voice deserves to be heard.",
+      "georgian": "ჩემი ხმა იმსახურებს მოსმენას.",
+      "transliteration": "chemi xma imisachurebs mosmenas",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Strength is asking, then listening.",
+      "georgian": "ძალა არის კითხვა და შემდეგ მოსმენა.",
+      "transliteration": "Zala aris kitxva da shemdeg mosmena",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I forgive myself and move forward.",
+      "georgian": "ვპატიობ თავს და წინ მივდივარ.",
+      "transliteration": "vpatiob Tavis da win mivdivar",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I protect my peace, not my pride.",
+      "georgian": "სიმშვიდეს ვიცავ, არა სიამაყეს.",
+      "transliteration": "simSvides vicav, ara siamaqes",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I take the next small step.",
+      "georgian": "ვდგამ შემდეგ პატარა ნაბიჯს.",
+      "transliteration": "vdgam shemdeg patara nabijS",
+      "category": "Strength",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I paint with watercolors, slowly",
+      "georgian": "წყლის საღებავებით ნელა ვხატავ",
+      "transliteration": "tsylis saqebavebit NELA vkhata",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I try origami, paper calming me",
+      "georgian": "ორიგამს ვცდი, ქაღალდი ამშვიდებს",
+      "transliteration": "origam s vtsdi, qaghaldi AMSHVIDEBS",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I make pasta, then watch it bubble",
+      "georgian": "პასტას ვამზადებ, მერე ვუყურებ, როგორ ბუშტავს",
+      "transliteration": "p'astas vAMZadeb, mere vuyureb, rogOR bUSHTavs",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I go for a night stroll",
+      "georgian": "ღამის სეირნობას მივდივარ",
+      "transliteration": "GHAMis sairnobas mıvdivar",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I stretch for ten minutes, no rush",
+      "georgian": "ათი წუთი ვივარჯიშებ, ჩქარობის გარეშე",
+      "transliteration": "ati WUTi vivarjiSheb, chqarobis gareSe",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I read recipe blogs and save ideas",
+      "georgian": "რეცეპტების ბლოგებს ვკითხულობ და იდეებს ვინიშნავ",
+      "transliteration": "rets'eptebis blogebs vkitkhulob da IDEebs vinishnav",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I practice drums on my desk softly",
+      "georgian": "ჩემს მაგიდაზე რბილად ვაკაკუნებ",
+      "transliteration": "chems magidaze rbilad vAKAKUNeb",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I unclench, then I exhale gently",
+      "georgian": "ვინძარცვებ, მერე ნაზად ვიქნევ სუნთქვას",
+      "transliteration": "vinzarcveb, mere NAZAD viqnev sunTqvas",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I let myself rest without guilt",
+      "georgian": "ვაძლევ თავს დასვენებას, დანაშაულის გარეშე",
+      "transliteration": "vadzev Tavis dasvenebas, danashaulis gareSe",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Small wins count, I believe it",
+      "georgian": "პატარა გამარჯვებები ითვლება, მჯერა",
+      "transliteration": "patara gaimarjvebebi itvleba, mjerA",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I choose sweetness in my tone",
+      "georgian": "ჩემს ტონში სიმსუბუქეს ვირჩევ",
+      "transliteration": "Chems tonSi SIMsubuqes virchev",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Today I celebrate me, quietly",
+      "georgian": "დღეს მშვიდად ვზეიმობ საკუთარ თავს",
+      "transliteration": "dRes mkvidrad vzeimob sakuTar Tavs",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I notice beauty on my way",
+      "georgian": "დაბრუნების გზაზე სილამაზეს ვამჩნევ",
+      "transliteration": "dabrunebis gzaze silamazes vAmCnev",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I stop doom-thinking, I come back",
+      "georgian": "ფიქრებს ვწყვეტ, და ისევ ვბრუნდები",
+      "transliteration": "fikrebs vC'etq'eb, da isev vbrundebi",
+      "category": "Happiness",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Help, I have trouble breathing.",
+      "georgian": "დახმარება, სუნთქვა მიჭირს.",
+      "transliteration": "daxmareba, SUNTQva mikHirs.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "Call now, my chest hurts badly.",
+      "georgian": "დაურეკეთ ახლა, გულმკერდი ძალიან მტკივა.",
+      "transliteration": "DAUREket AQA, gulmkerdi Z mtkiva.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "My breathing is wheezing and tight.",
+      "georgian": "ჩასუნთქვა მიჭირს, სუნთქვა ვყიჟინებ.",
+      "transliteration": "chasuntqva mikHirs, SUNTqva vi-qiin-eB.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I might be having an allergic reaction.",
+      "georgian": "ალერგიული რეაქცია შეიძლება მქონდეს.",
+      "transliteration": "aLERg reaktsia SHesaZloa maqvndes.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "My throat feels closed, please help.",
+      "georgian": "ყელი მეხურება, გთხოვთ დამეხმარეთ.",
+      "transliteration": "yeli mexureba, gTxovt damexmareT.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "I cut my finger, it won’t stop bleeding.",
+      "georgian": "თითს მოვიკვეთე, სისხლდენა არ ჩერდება.",
+      "transliteration": "TITs moviKVETe, sisxlDeNA ar cherdeba.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
+    },
+    {
+      "english": "There’s a deep cut on my leg.",
+      "georgian": "ჩემს ფეხზე ღრმა ჭრილობაა.",
+      "transliteration": "chems pexze GRMA chRiliobaA.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T12:38:53.436593"
     }
   ],
-  "last_updated": "2027-01-01T13:57:59.090357"
+  "last_updated": "2027-01-02T12:38:53.436593"
 }
